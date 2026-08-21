@@ -471,7 +471,7 @@
   {
     "id": "default:dirt_with_snow",
     "nome": "Terra com neve",
-    "descricao": "",
+    "descricao": "Bloco de terra com neve.",
     "categoria": "bloco",
     "imagem": "default_snow.png",
     "grupos": [
@@ -481,7 +481,7 @@
   {
     "id": "default:dry_dirt",
     "nome": "Terra seca",
-    "descricao": "",
+    "descricao": "Bloco de terra seca",
     "categoria": "bloco",
     "imagem": "default_dry_dirt.png",
     "grupos": [
@@ -784,7 +784,7 @@
   {
     "id": "default:obsidian_block",
     "nome": "Bloco de obsidiana",
-    "descricao": "",
+    "descricao": "Bloco de obsidiana. Item também é vendido por NPC.",
     "categoria": "bloco",
     "imagem": "default_obsidian_block.png",
     "grupos": []
@@ -1197,7 +1197,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv1",
     "nome": "Frasco Eletrico NV.1",
-    "descricao": "Frasco que causa dano elemental de ar NV.1 em área",
+    "descricao": "Frasco que causa dano elemental de ar NV.1 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_eletrico_1.png",
     "grupos": []
@@ -1205,7 +1205,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv2",
     "nome": "Frasco Eletrico NV.2",
-    "descricao": "Frasco que causa dano elemental de ar NV.2 em área",
+    "descricao": "Frasco que causa dano elemental de ar NV.2 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_eletrico_2.png",
     "grupos": []
@@ -1213,7 +1213,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv3",
     "nome": "Frasco Eletrico NV.3",
-    "descricao": "Frasco que causa dano elemental de ar NV.3 em área",
+    "descricao": "Frasco que causa dano elemental de ar NV.3 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_eletrico_3.png",
     "grupos": []
@@ -1221,7 +1221,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv4",
     "nome": "Frasco Eletrico NV.4",
-    "descricao": "Frasco que causa dano elemental de ar NV.4 em área",
+    "descricao": "Frasco que causa dano elemental de ar NV.4 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_eletrico_4.png",
     "grupos": []
@@ -1229,7 +1229,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv1",
     "nome": "Frasco De Nevasca NV.1",
-    "descricao": "Frasco que causa dano elemental de água NV.1 em área",
+    "descricao": "Frasco que causa dano elemental de água NV.1 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_nevasca_1.png",
     "grupos": []
@@ -1237,7 +1237,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv2",
     "nome": "Frasco De Nevasca NV.2",
-    "descricao": "Frasco que causa dano elemental de água NV.2 em área",
+    "descricao": "Frasco que causa dano elemental de água NV.2 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_nevasca_2.png",
     "grupos": []
@@ -1245,7 +1245,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv3",
     "nome": "Frasco De Nevasca NV.3",
-    "descricao": "Frasco que causa dano elemental de água NV.3 em área",
+    "descricao": "Frasco que causa dano elemental de água NV.3 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_nevasca_3.png",
     "grupos": []
@@ -1253,7 +1253,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv4",
     "nome": "Frasco De Nevasca NV.4",
-    "descricao": "Frasco que causa dano elemental de água NV.4 em área",
+    "descricao": "Frasco que causa dano elemental de água NV.4 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_nevasca_4.png",
     "grupos": []
@@ -1261,7 +1261,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv1",
     "nome": "Frasco Do Tremor NV.1",
-    "descricao": "Frasco que causa dano elemental de terra NV.1 em área",
+    "descricao": "Frasco que causa dano elemental de terra NV.1 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_tremor_nv_1.png",
     "grupos": []
@@ -1269,7 +1269,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv2",
     "nome": "Frasco Do Tremor NV.2",
-    "descricao": "Frasco que causa dano elemental de terra NV.2 em área",
+    "descricao": "Frasco que causa dano elemental de terra NV.2 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_tremor_nv_2.png",
     "grupos": []
@@ -1277,7 +1277,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv3",
     "nome": "Frasco Do Tremor NV.3",
-    "descricao": "Frasco que causa dano elemental de terra NV.3 em área",
+    "descricao": "Frasco que causa dano elemental de terra NV.3 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_tremor_nv_3.png",
     "grupos": []
@@ -1285,7 +1285,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv4",
     "nome": "Frasco Do Tremor NV.4",
-    "descricao": "Frasco que causa dano elemental de terra NV.4 em área",
+    "descricao": "Frasco que causa dano elemental de terra NV.4 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_tremor_nv_4.png",
     "grupos": []
@@ -1293,7 +1293,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv1",
     "nome": "Frasco Incendiario NV.1",
-    "descricao": "Frasco que causa dano elemental de fogo NV.1 em área",
+    "descricao": "Frasco que causa dano elemental de fogo NV.1 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_fogo_nv_1.png",
     "grupos": []
@@ -1301,7 +1301,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv2",
     "nome": "Frasco Incendiario NV.2",
-    "descricao": "Frasco que causa dano elemental de fogo NV.2 em área",
+    "descricao": "Frasco que causa dano elemental de fogo NV.2 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_fogo_nv_2.png",
     "grupos": []
@@ -1309,7 +1309,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv3",
     "nome": "Frasco Incendiario NV.3",
-    "descricao": "Frasco que causa dano elemental de fogo NV.3 em área",
+    "descricao": "Frasco que causa dano elemental de fogo NV.3 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_fogo_nv_3.png",
     "grupos": []
@@ -1317,7 +1317,7 @@
   {
     "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv4",
     "nome": "Frasco Incendiario NV.4",
-    "descricao": "Frasco que causa dano elemental de fogo NV.4 em área",
+    "descricao": "Frasco que causa dano elemental de fogo NV.4 em área.",
     "categoria": "item",
     "imagem": "frasco_quimico_fogo_nv_4.png",
     "grupos": []
@@ -1325,7 +1325,7 @@
   {
     "id": "syggncod_efeitos:antialergico",
     "nome": "Antialérgico - cura alergia",
-    "descricao": "Antialérgico - cura alergia",
+    "descricao": "Antialérgico - cura alergia.",
     "categoria": "item",
     "imagem": "cura_antialergico.png",
     "grupos": []
@@ -1333,7 +1333,7 @@
   {
     "id": "syggncod_efeitos:antibiotico",
     "nome": "Antibiótico - cura infecção",
-    "descricao": "Antibiótico - cura infecção",
+    "descricao": "Antibiótico - cura infecção.",
     "categoria": "item",
     "imagem": "cura_antibiotico.png",
     "grupos": []
@@ -1341,7 +1341,7 @@
   {
     "id": "syggncod_efeitos:desintoxicante",
     "nome": "Desintoxicante - cura intoxicação",
-    "descricao": "Desintoxicante - cura intoxicação",
+    "descricao": "Desintoxicante - cura intoxicação.",
     "categoria": "item",
     "imagem": "cura_desintoxicante.png",
     "grupos": []
@@ -1349,7 +1349,7 @@
   {
     "id": "syggncod_efeitos:vitamina",
     "nome": "Vitamina - cura lentidão",
-    "descricao": "Vitamina - cura lentidão",
+    "descricao": "Vitamina - cura lentidão.",
     "categoria": "item",
     "imagem": "cura_lentidao.png",
     "grupos": []
@@ -1357,7 +1357,7 @@
   {
     "id": "syggncod_ferramenta:bancada_energia",
     "nome": "Bancada Refino Energético",
-    "descricao": "Bancada de Refino Energético",
+    "descricao": "Bancada de Refino Energético.",
     "categoria": "bloco",
     "imagem": "bancada_energia.png",
     "grupos": [
@@ -1368,7 +1368,7 @@
   {
     "id": "syggncod_ferramenta:cabeca_ferramenta",
     "nome": "Cabeça Ferramenta",
-    "descricao": "Cabeça de Ferramenta",
+    "descricao": "Cabeça de Ferramenta.",
     "categoria": "item",
     "imagem": "cabeca_ferramenta.png",
     "grupos": []
@@ -1376,7 +1376,7 @@
   {
     "id": "syggncod_ferramenta:cabo_ferramenta",
     "nome": "Cabo Ferramenta",
-    "descricao": "Cabo de Ferramenta",
+    "descricao": "Cabo de Ferramenta.",
     "categoria": "ferramenta",
     "imagem": "cabo_ferramenta.png",
     "grupos": [
@@ -1386,7 +1386,7 @@
   {
     "id": "syggncod_ferramenta:energia_avancada",
     "nome": "Núcleo Energético Avançado",
-    "descricao": "Núcleo Energético Avançado",
+    "descricao": "Núcleo Energético Avançado.",
     "categoria": "item",
     "imagem": "energia_avancada.png",
     "grupos": []
@@ -1394,7 +1394,7 @@
   {
     "id": "syggncod_ferramenta:ferramenta_1",
     "nome": "Ferramenta Energética - 1",
-    "descricao": "Ferramenta Energética - ",
+    "descricao": "Ferramenta com capacidade energética de 5 pedras Syggncod. Quebra blocos de acordo com sua capacidade de carga.",
     "categoria": "ferramenta",
     "imagem": "pick_x_0.png",
     "grupos": [
@@ -1405,7 +1405,7 @@
   {
     "id": "syggncod_ferramenta:ferramenta_2",
     "nome": "Ferramenta Energética - 2",
-    "descricao": "Ferramenta Energética - ",
+    "descricao": "Ferramenta com capacidade energética de 10 pedras Syggncod. Quebra blocos de acordo com sua capacidade de carga.",
     "categoria": "ferramenta",
     "imagem": "pick_y_0.png",
     "grupos": [
@@ -1415,8 +1415,8 @@
   },
   {
     "id": "syggncod_ferramenta:ferramenta_3",
-    "nome": "Ferramenta Energética - 2",
-    "descricao": "Ferramenta Energética - ",
+    "nome": "Ferramenta Energética - 3",
+    "descricao": "Ferramenta com capacidade energética de 15 pedras Syggncod. Quebra blocos de acordo com sua capacidade de carga. Pode seu refinada em uma bancada de refino do +1 até o +20. Ao refinar a capacidade energética é aumentada de acordo com o nível do refino.",
     "categoria": "ferramenta",
     "imagem": "pick_z_0.png",
     "grupos": [
@@ -1427,7 +1427,7 @@
   {
     "id": "syggncod_fornalha:fornalha",
     "nome": "Fornalha Syggcod",
-    "descricao": "Fornalha Syggcod",
+    "descricao": "Fornalha Syggcod. Permite o processamento de itens. Usa Pedra Syggncod como combustível.",
     "categoria": "bloco",
     "imagem": "fornalha.png",
     "grupos": [
@@ -1596,7 +1596,7 @@
   {
     "id": "syggncod_itens:cristal_agua_planta",
     "nome": "Cristal Elemental Água",
-    "descricao": "Cristal Elemental de Água",
+    "descricao": "Cristal místico imbuído com a essência da ÁGUA. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado, seus fragmentos em armas com slot elemental, convertendo o dano dos ataques para o elemento ÁGUA.",
     "categoria": "bloco",
     "imagem": "cristal_agua.png",
     "grupos": [
@@ -1607,7 +1607,7 @@
   {
     "id": "syggncod_itens:cristal_ar_planta",
     "nome": "Cristal Elemental Ar",
-    "descricao": "Cristal Elemental de Ar",
+    "descricao": "Cristal místico imbuído com a essência do vento. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado, seus fragmentos em armas com slot elemental, convertendo o dano dos ataques para o elemento AR.",
     "categoria": "bloco",
     "imagem": "cristal_ar.png",
     "grupos": [
@@ -1618,7 +1618,7 @@
   {
     "id": "syggncod_itens:cristal_fogo_planta",
     "nome": "Cristal Elemental Fogo",
-    "descricao": "Cristal Elemental de Fogo",
+    "descricao": "Cristal místico imbuído com a essência do FOGO. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado, seus fragmentos em armas com slot elemental, convertendo o dano dos ataques para o elemento FOGO.",
     "categoria": "bloco",
     "imagem": "cristal_fogo.png",
     "grupos": [
@@ -1629,7 +1629,7 @@
   {
     "id": "syggncod_itens:cristal_terra_planta",
     "nome": "Cristal Elemental Terra",
-    "descricao": "Cristal Elemental de Terra",
+    "descricao": "Cristal místico imbuído com a essência da TERRA. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado, seus fragmentos em armas com slot elemental, convertendo o dano dos ataques para o elemento TERRA.",
     "categoria": "bloco",
     "imagem": "cristal_terra.png",
     "grupos": [
@@ -1656,7 +1656,7 @@
   {
     "id": "syggncod_itens:fragmento_agua",
     "nome": "Fragmento Cristal Água",
-    "descricao": "Fragmento de Cristal da Água",
+    "descricao": "Fragmento de Cristal da Água. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado em armas com slot elemental, convertendo o dano dos ataques para o elemento água.",
     "categoria": "item",
     "imagem": "fragmento_agua.png",
     "grupos": []
@@ -1664,7 +1664,7 @@
   {
     "id": "syggncod_itens:fragmento_ar",
     "nome": "Fragmento Cristal Ar",
-    "descricao": "Fragmento de Cristal do Ar",
+    "descricao": "Fragmento de Cristal do Ar. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado em armas com slot elemental, convertendo o dano dos ataques para o elemento ar.",
     "categoria": "item",
     "imagem": "fragmento_ar.png",
     "grupos": []
@@ -1672,7 +1672,7 @@
   {
     "id": "syggncod_itens:fragmento_fogo",
     "nome": "Fragmento Cristal Fogo",
-    "descricao": "Fragmento de Cristal do Fogo",
+    "descricao": "Fragmento de Cristal do Fogo. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado em armas com slot elemental, convertendo o dano dos ataques para o elemento fogo.",
     "categoria": "item",
     "imagem": "fragmento_fogo.png",
     "grupos": []
@@ -1680,7 +1680,7 @@
   {
     "id": "syggncod_itens:fragmento_terra",
     "nome": "Fragmento Cristal Terra",
-    "descricao": "Fragmento de Cristal da Terra",
+    "descricao": "Fragmento de Cristal da Terra. Usado como ingrediente na fabricação de frascos elementais. Também pode ser equipado em armas com slot elemental, convertendo o dano dos ataques para o elemento terra.",
     "categoria": "item",
     "imagem": "fragmento_terra.png",
     "grupos": []
@@ -1704,7 +1704,7 @@
   {
     "id": "syggncod_itens:frasco_vazio",
     "nome": "Frasco Vazio",
-    "descricao": "Frasco Vazio",
+    "descricao": "Frasco Vazio. Recipiente usado para guardar líquidos.",
     "categoria": "item",
     "imagem": "frasco_vazio.png",
     "grupos": []
@@ -1798,7 +1798,7 @@
   {
     "id": "syggncod_itens:reagente_rochoso",
     "nome": "Reagente Rochoso",
-    "descricao": "Reagente Rochoso",
+    "descricao": "Reagente Rochoso. Item vendido em NPC.",
     "categoria": "item",
     "imagem": "reagente_rochoso.png",
     "grupos": []
@@ -1806,7 +1806,7 @@
   {
     "id": "syggncod_itens:reagente_runico",
     "nome": "Reagente Runico",
-    "descricao": "Reagente Runico",
+    "descricao": "Reagente Runico. Item vendido em NPC.",
     "categoria": "item",
     "imagem": "reagente_runico.png",
     "grupos": []
@@ -1824,7 +1824,7 @@
   {
     "id": "syggncod_itens:syggncod_catalizada",
     "nome": "Syggncod Catalizada",
-    "descricao": "Syggncod Catalizada",
+    "descricao": "Syggncod Catalizada. Refinada em uma fornalha.",
     "categoria": "item",
     "imagem": "syggncod_catalizada.png",
     "grupos": []
@@ -1840,7 +1840,7 @@
   {
     "id": "syggncod_itens:syggncod_estabilizada",
     "nome": "Syggncod Estabilizada",
-    "descricao": "Syggncod Estabilizada",
+    "descricao": "Syggncod Estabilizada. Refinada em uma fornalha.",
     "categoria": "item",
     "imagem": "syggncod_estabilizada.png",
     "grupos": []
@@ -1856,7 +1856,7 @@
   {
     "id": "syggncod_itens:syggncod_refinada",
     "nome": "Syggncod Refinada",
-    "descricao": "Syggncod Refinada",
+    "descricao": "Syggncod Refinada. Refinada em uma fornalha.",
     "categoria": "item",
     "imagem": "syggncod_refinada.png",
     "grupos": []
@@ -1872,7 +1872,7 @@
   {
     "id": "syggncod_itens:syggncod_saturada",
     "nome": "Syggncod Saturada",
-    "descricao": "Syggncod Saturada",
+    "descricao": "Syggncod Saturada. Refinada em uma fornalha.",
     "categoria": "item",
     "imagem": "syggncod_saturada.png",
     "grupos": []
@@ -1896,7 +1896,7 @@
   {
     "id": "syggncod_itens:tripe_acampamento",
     "nome": "Tripé Acampamento",
-    "descricao": "Tripé de Acampamento(Salva ponto de retorno)",
+    "descricao": "Tripé de Acampamento. Salva ponto de retorno. Possuí 6 slots exclusivos ao jogador.",
     "categoria": "bloco",
     "imagem": "tripe.png",
     "grupos": [
@@ -1907,7 +1907,7 @@
   {
     "id": "syggncod_mascara:bancada_insignia",
     "nome": "Bancada Aprimoramento Insígnias",
-    "descricao": "Bancada de Aprimoramento de Insígnias",
+    "descricao": "Bancada de aprimoramento de insígnias. Permite refinar insígnias usando uma molécula biocondutora.",
     "categoria": "bloco",
     "imagem": "bancada_insiginia_topo.png",
     "grupos": [
@@ -1929,7 +1929,7 @@
   {
     "id": "syggncod_mascara:gel_sinaptico",
     "nome": "Gel Sináptico",
-    "descricao": "Gel Sináptico",
+    "descricao": "Gel Sináptico. Fabricado em uma fornalha",
     "categoria": "item",
     "imagem": "gel_sinaptico.png",
     "grupos": []
@@ -1937,7 +1937,7 @@
   {
     "id": "syggncod_mascara:insignia",
     "nome": "Insígnia Biocondutora",
-    "descricao": "Insígnia Biocondutora. Equipável em slot de máscara. ",
+    "descricao": "Insígnia Biocondutora. Equipável em slot de máscara. Pode ser refinada 15 vezes usando uma molécula biocondutora em uma bancada de insígnias. Cada refino aumenta um determinado atributo que é escolhido no momento do refino.",
     "categoria": "item",
     "imagem": "insignia.png",
     "grupos": [
@@ -1963,7 +1963,7 @@
   {
     "id": "syggncod_mascara:mascara_base",
     "nome": "Mascara",
-    "descricao": "Mascara",
+    "descricao": "Máscara. Ao ser fabricada gera entre 1 e 20 pontos em seus 4 atributos de forma aleatória. Pode ser evoluída 20 leveis. A cada 5 leveis, pode-se abrir um slot em uma bancada de insígnia que permite equipar uma insígnia biomolecular.",
     "categoria": "item",
     "imagem": "mascara_base.png",
     "grupos": [
@@ -2022,7 +2022,7 @@
   {
     "id": "syggncod_mascara:molde_mascara",
     "nome": "Molde mascara",
-    "descricao": "Molde de mascara(Usado na fabricação de mascaras)",
+    "descricao": "Molde de máscara. Usado na fabricação de máscaras.",
     "categoria": "item",
     "imagem": "molde_mascara.png",
     "grupos": []
@@ -2030,7 +2030,7 @@
   {
     "id": "syggncod_mascara:nucleo_biomolecular",
     "nome": "Núcleo Biomolecular",
-    "descricao": "Núcleo Biomolecular. Permite aprimorar uma insígnia para aumentar seus atributos. Usando em bancada de insígnia",
+    "descricao": "Núcleo Biomolecular. Permite aprimorar uma insígnia para aumentar seus atributos. Usando em bancada de insígnia.",
     "categoria": "item",
     "imagem": "nucleo_biomolecular.png",
     "grupos": []
@@ -2038,7 +2038,7 @@
   {
     "id": "syggncod_mascara:perfurador",
     "nome": "Perfurador",
-    "descricao": "Perfurador",
+    "descricao": "Perfurador. Usado para abrir slots em mácaras. Necessário bancada de máscaras.",
     "categoria": "item",
     "imagem": "perfurador.png",
     "grupos": []
@@ -2054,7 +2054,7 @@
   {
     "id": "syggncod_npc:expositor",
     "nome": "Expositor",
-    "descricao": "Expositor",
+    "descricao": "Permite inserção de alimentos. Cada slot com alimento atrai um viajante, tatalizando até 3 viajantes por dia que podem surgir.",
     "categoria": "bloco",
     "imagem": "textura_expositor_vazio.png",
     "grupos": [
@@ -2066,7 +2066,7 @@
   {
     "id": "syggncod_npc:soro_regenerativo",
     "nome": "Soro Regenerativo",
-    "descricao": "Soro Regenerativo",
+    "descricao": "Soro Regenerativo é usado para curar NPCs.",
     "categoria": "item",
     "imagem": "soro_regenerativo.png",
     "grupos": [
@@ -2076,7 +2076,7 @@
   {
     "id": "syggncod_mob:bau_militar",
     "nome": "Baú Militar",
-    "descricao": "Baú que é encontrado no mundo. Precisa da chave para abrir. Após aberto se auto destrói",
+    "descricao": "Baú que é encontrado no mundo. Precisa da chave para abrir. Após aberto se auto destrói.",
     "categoria": "item",
     "imagem": "textura_bau_chave_topo.png",
     "grupos": []
@@ -2084,7 +2084,7 @@
   {
     "id": "syggncod_arma:faca_militar",
     "nome": "Faca Militar",
-    "descricao": "Faca militar para combate corpo a corpo. Possui slot para equipar fragmentos elementais",
+    "descricao": "Faca militar para combate corpo a corpo. Possui slot para equipar fragmentos elementais. Dano base 20.",
     "categoria": "arma",
     "imagem": "faca_militar.png",
     "grupos": []
@@ -2092,7 +2092,7 @@
   {
     "id": "syggncod_arma:faca_madeira",
     "nome": "Faca De Madeira",
-    "descricao": "Faca de madeira para combate corpo a corpo.",
+    "descricao": "Faca de madeira para combate corpo a corpo. Dano base 5.",
     "categoria": "arma",
     "imagem": "faca_madeira.png",
     "grupos": []
@@ -2100,7 +2100,7 @@
   {
     "id": "syggncod_sementes:adubo",
     "nome": "Adubo",
-    "descricao": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.",
+    "descricao": "Adubo usado para cultivo.",
     "categoria": "item",
     "imagem": "adubo.png",
     "grupos": []
@@ -2120,7 +2120,7 @@
   {
     "id": "syggncod_sementes:bolo_feroudia",
     "nome": "Bolo Feroudia",
-    "descricao": "Bolo de Feroudia",
+    "descricao": "Bolo de Feroudia. Fornce 6 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "bolo_feroudia.png",
     "grupos": []
@@ -2128,7 +2128,7 @@
   {
     "id": "syggncod_sementes:bolo_luminerva",
     "nome": "Bolo Luminerva",
-    "descricao": "Bolo de Luminerva",
+    "descricao": "Bolo de Luminerva. Fornce 6 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "bolo_luminerva.png",
     "grupos": []
@@ -2136,7 +2136,7 @@
   {
     "id": "syggncod_sementes:bolo_noxflora",
     "nome": "Bolo Noxflora",
-    "descricao": "Bolo de Noxflora",
+    "descricao": "Bolo de Noxflora. Fornce 6 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "bolo_noxflora.png",
     "grupos": []
@@ -2144,7 +2144,7 @@
   {
     "id": "syggncod_sementes:bolo_sanavita",
     "nome": "Bolo Sanavita",
-    "descricao": "Bolo de Sanavita",
+    "descricao": "Bolo de Sanavita. Fornce 6 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "bolo_sanavita.png",
     "grupos": []
@@ -2152,7 +2152,7 @@
   {
     "id": "syggncod_sementes:bolo_verdalma",
     "nome": "Bolo Verdalma",
-    "descricao": "Bolo de Verdalma",
+    "descricao": "Bolo de Verdalma. Fornce 6 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "bolo_verdalma.png",
     "grupos": []
@@ -2321,7 +2321,7 @@
   {
     "id": "syggncod_sementes:fogao_refino",
     "nome": "Fogao Refino Comida",
-    "descricao": "Fogao de Refino de Comida",
+    "descricao": "Fogao que permite refinar tortas e aumentar o buff fornecido.",
     "categoria": "bloco",
     "imagem": "fogao_comida.png",
     "grupos": [
@@ -2383,7 +2383,7 @@
   {
     "id": "syggncod_sementes:fruto_feroudia",
     "nome": "Fruto Feroudia",
-    "descricao": "Fruto de Feroudia",
+    "descricao": "Fruto de Feroudia. Fornce 2 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "fruto_feroudia.png",
     "grupos": [
@@ -2395,7 +2395,7 @@
   {
     "id": "syggncod_sementes:fruto_luminerva",
     "nome": "Fruto Luminerva",
-    "descricao": "Fruto de Luminerva",
+    "descricao": "Fruto de Luminerva. Fornce 2 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "fruto_luminerva.png",
     "grupos": [
@@ -2407,7 +2407,7 @@
   {
     "id": "syggncod_sementes:fruto_noxflora",
     "nome": "Fruto Noxflora",
-    "descricao": "Fruto de Noxflora",
+    "descricao": "Fruto de Noxflora. Fornce 2 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "fruto_noxflora.png",
     "grupos": [
@@ -2419,7 +2419,7 @@
   {
     "id": "syggncod_sementes:fruto_sanavita",
     "nome": "Fruto Sanavita",
-    "descricao": "Fruto de Sanavita",
+    "descricao": "Fruto de Sanavita. Fornce 2 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "fruto_sanavita.png",
     "grupos": [
@@ -2432,7 +2432,7 @@
   {
     "id": "syggncod_sementes:fruto_verdalma",
     "nome": "Fruto Verdalma",
-    "descricao": "Fruto de Verdalma",
+    "descricao": "Fruto de Verdalma. Fornce 2 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "fruto_verdalma.png",
     "grupos": [
@@ -2444,7 +2444,7 @@
   {
     "id": "syggncod_sementes:geleia_feroudia",
     "nome": "Geleia Fruto Feroudia",
-    "descricao": "Geleia de Fruto de Feroudia",
+    "descricao": "Geleia de Fruto de Feroudia. Fornce 4 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "geleia_feroudia.png",
     "grupos": []
@@ -2452,7 +2452,7 @@
   {
     "id": "syggncod_sementes:geleia_luminerva",
     "nome": "Geleia Fruto Luminerva",
-    "descricao": "Geleia de Fruto de Luminerva",
+    "descricao": "Geleia de Fruto de Luminerva. Fornce 4 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "geleia_luminerva.png",
     "grupos": []
@@ -2460,7 +2460,7 @@
   {
     "id": "syggncod_sementes:geleia_noxflora",
     "nome": "Geleia Fruto Noxflora",
-    "descricao": "Geleia de Fruto de Noxflora",
+    "descricao": "Geleia de Fruto de Noxflora. Fornce 4 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "geleia_noxflora.png",
     "grupos": []
@@ -2468,7 +2468,7 @@
   {
     "id": "syggncod_sementes:geleia_sanavita",
     "nome": "Geleia Fruto Sanavita",
-    "descricao": "Geleia de Fruto de Sanavita",
+    "descricao": "Geleia de Fruto de Sanavita. Fornce 4 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "geleia_sanavita.png",
     "grupos": []
@@ -2476,7 +2476,7 @@
   {
     "id": "syggncod_sementes:geleia_verdalma",
     "nome": "Geleia Fruto Verdalma",
-    "descricao": "Geleia de Fruto de Verdalma",
+    "descricao": "Geleia de Fruto de Verdalma. Fornce 4 de HP ao jogador, ao ser consumido.",
     "categoria": "item",
     "imagem": "geleia_verdalma.png",
     "grupos": []
@@ -2656,7 +2656,7 @@
   {
     "id": "syggncod_terrenos:olho_guardiao",
     "nome": "Olho Guardião Terra",
-    "descricao": "Olho do Guardião da Terra",
+    "descricao": "Olho do Guardião da Terra, usado para comprar e vender terreno. Um bloco por vez.",
     "categoria": "ferramenta",
     "imagem": "olho_guardiao.png",
     "grupos": []
