@@ -1,0 +1,2664 @@
+[
+  {
+    "id": "default:acacia_bush_leaves",
+    "nome": "Folhas de Acacia",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_acacia_leaves_simple.png",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "oddly_breakable_by_hand",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:acacia_leaves",
+    "nome": "Folhas de Acacia",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_acacia_leaves.png",
+    "grupos": [
+      "snappy",
+      "leafdecay",
+      "oddly_breakable_by_hand",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:acacia_tree",
+    "nome": "Madeira de Acacia",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_acacia_tree_top.png",
+    "grupos": [
+      "tree"
+    ]
+  },
+  {
+    "id": "default:acacia_wood",
+    "nome": "Tronco de Acacia",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_acacia_wood.png",
+    "grupos": [
+      "wood"
+    ]
+  },
+  {
+    "id": "default:apple",
+    "nome": "Maçã",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_apple.png",
+    "grupos": [
+      "fleshy",
+      "dig_immediate",
+      "flammable",
+      "leafdecay",
+      "leafdecay_drop",
+      "food_apple",
+      "frutos",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "default:aspen_leaves",
+    "nome": "Folhas de Aspen",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_aspen_leaves.png",
+    "grupos": [
+      "snappy",
+      "leafdecay",
+      "oddly_breakable_by_hand",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:aspen_tree",
+    "nome": "Tronco de Aspen",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_aspen_tree_top.png",
+    "grupos": [
+      "tree"
+    ]
+  },
+  {
+    "id": "default:aspen_wood",
+    "nome": "Madeira de Aspen",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_aspen_wood.png",
+    "grupos": [
+      "wood"
+    ]
+  },
+  {
+    "id": "default:blueberries",
+    "nome": "Blue Berries",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_blueberries.png",
+    "grupos": [
+      "food_blueberries",
+      "food_berry",
+      "frutos"
+    ]
+  },
+  {
+    "id": "default:blueberry_bush_leaves",
+    "nome": "Folha com Blue Berries",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_blueberry_bush_leaves.png",
+    "grupos": [
+      "flammable",
+      "leaves"
+    ]
+  },
+  {
+    "id": "default:book",
+    "nome": "Livro",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_book.png",
+    "grupos": [
+      "book",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:book_written",
+    "nome": "Livro Escrito",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_book_written.png",
+    "grupos": [
+      "book",
+      "not_in_creative_inventory",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:brick",
+    "nome": "Tijolo",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:bush_leaves",
+    "nome": "Folhas de arbusto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_leaves_simple.png",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:bush_sapling",
+    "nome": "Muda de arbusto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_bush_sapling.png",
+    "grupos": [
+      "snappy",
+      "dig_immediate",
+      "flammable",
+      "attached_node",
+      "sapling"
+    ]
+  },
+  {
+    "id": "default:bush_stem",
+    "nome": "Caule de arbusto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_bush_stem.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:cactus",
+    "nome": "Cacto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_cactus_top.png",
+    "grupos": []
+  },
+  {
+    "id": "default:cave_ice",
+    "nome": "Gelo de caverna",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_ice.png",
+    "grupos": []
+  },
+  {
+    "id": "default:clay",
+    "nome": "Argila",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_clay.png",
+    "grupos": []
+  },
+  {
+    "id": "default:clay_brick",
+    "nome": "Tijolo de argila",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_clay_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:clay_lump",
+    "nome": "Pedaço de argila",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_clay_lump.png",
+    "grupos": []
+  },
+  {
+    "id": "default:cloud",
+    "nome": "Nuvem",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_cloud.png",
+    "grupos": [
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "default:coal_lump",
+    "nome": "Pedaço de carvão",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_coal_lump.png",
+    "grupos": [
+      "coal",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:coalblock",
+    "nome": "Bloco de carvão",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coal_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:cobble",
+    "nome": "Pedregulho",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_cobble.png",
+    "grupos": []
+  },
+  {
+    "id": "default:coral_brown",
+    "nome": "Coral marrom",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_brown.png",
+    "grupos": [
+      "flora"
+    ]
+  },
+  {
+    "id": "default:coral_cyan",
+    "nome": "Coral ciano",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_cyan.png",
+    "grupos": [
+      "snappy",
+      "flora",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:coral_green",
+    "nome": "Coral verde",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_green.png",
+    "grupos": [
+      "snappy",
+      "flora",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:coral_orange",
+    "nome": "Coral laranja",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_orange.png",
+    "grupos": [
+      "flora"
+    ]
+  },
+  {
+    "id": "default:coral_pink",
+    "nome": "Coral rosa",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_pink.png",
+    "grupos": [
+      "snappy",
+      "flora",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:coral_skeleton",
+    "nome": "Esqueleto de coral",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coral_skeleton.png",
+    "grupos": [
+      "flora"
+    ]
+  },
+  {
+    "id": "default:desert_cobble",
+    "nome": "Pedregulho do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_cobble.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_sand",
+    "nome": "Areia do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_sand.png",
+    "grupos": [
+      "sand"
+    ]
+  },
+  {
+    "id": "default:desert_sandstone",
+    "nome": "Arenito do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_sandstone.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_sandstone_block",
+    "nome": "Bloco de arenito do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_sandstone_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_sandstone_brick",
+    "nome": "Tijolo de arenito do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_sandstone_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_stone",
+    "nome": "Pedra do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_stone.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_stone_block",
+    "nome": "Bloco de pedra do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_stone_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:desert_stonebrick",
+    "nome": "Tijolo de pedra do deserto",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_desert_stone_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:diamond",
+    "nome": "Diamante",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_diamond.png",
+    "grupos": []
+  },
+  {
+    "id": "default:diamondblock",
+    "nome": "Bloco de diamante",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_diamond_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:dirt",
+    "nome": "Terra",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_dirt.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dirt_with_coniferous_litter",
+    "nome": "Terra com serrapilheira de coníferas",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_coniferous_litter.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dirt_with_dry_grass",
+    "nome": "Terra com grama seca",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_dry_grass.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dirt_with_grass",
+    "nome": "Terra com grama",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_grass.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dirt_with_rainforest_litter",
+    "nome": "Terra com serrapilheira de floresta tropical",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_rainforest_litter.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dirt_with_snow",
+    "nome": "Terra com neve",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_snow.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dry_dirt",
+    "nome": "Terra seca",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_dry_dirt.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dry_dirt_with_dry_grass",
+    "nome": "Terra seca com grama seca",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_dry_grass.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:dry_shrub",
+    "nome": "Arbusto seco",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_dry_shrub.png",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "attached_node",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:emergent_jungle_sapling",
+    "nome": "Muda de árvore emergente da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_emergent_jungle_sapling.png",
+    "grupos": []
+  },
+  {
+    "id": "default:flint",
+    "nome": "Pedra-pome",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_flint.png",
+    "grupos": []
+  },
+  {
+    "id": "default:glass",
+    "nome": "Vidro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_glass.png",
+    "grupos": [
+      "cracky",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "default:gold_ingot",
+    "nome": "Lingote de ouro",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_gold_ingot.png",
+    "grupos": []
+  },
+  {
+    "id": "default:gold_lump",
+    "nome": "Pedaço de ouro",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_gold_lump.png",
+    "grupos": []
+  },
+  {
+    "id": "default:goldblock",
+    "nome": "Bloco de ouro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_gold_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:gravel",
+    "nome": "Cascalho",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_gravel.png",
+    "grupos": []
+  },
+  {
+    "id": "default:ice",
+    "nome": "Gelo",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_ice.png",
+    "grupos": []
+  },
+  {
+    "id": "default:iron_lump",
+    "nome": "Pedaço de ferro",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_iron_lump.png",
+    "grupos": []
+  },
+  {
+    "id": "default:junglegrass",
+    "nome": "Grama da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_junglegrass.png",
+    "grupos": [
+      "snappy",
+      "oddly_breakable_by_hand",
+      "flora",
+      "attached_node",
+      "grass",
+      "junglegrass",
+      "flammable",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:jungleleaves",
+    "nome": "Folhas da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_jungleleaves.png",
+    "grupos": [
+      "snappy",
+      "leafdecay",
+      "oddly_breakable_by_hand",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:junglesapling",
+    "nome": "Muda de árvore da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_junglesapling.png",
+    "grupos": []
+  },
+  {
+    "id": "default:jungletree",
+    "nome": "Árvore da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_jungletree_top.png",
+    "grupos": [
+      "tree"
+    ]
+  },
+  {
+    "id": "default:junglewood",
+    "nome": "Madeira da selva",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_junglewood.png",
+    "grupos": [
+      "wood"
+    ]
+  },
+  {
+    "id": "default:ladder_steel",
+    "nome": "Escada de aço",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_ladder_steel.png",
+    "grupos": [
+      "cracky"
+    ]
+  },
+  {
+    "id": "default:ladder_wood",
+    "nome": "Escada de madeira",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_ladder_wood.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:large_cactus_seedling",
+    "nome": "Muda de cacto grande",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_large_cactus_seedling.png",
+    "grupos": [
+      "choppy",
+      "dig_immediate",
+      "attached_node",
+      "flora",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:lava_source",
+    "nome": "Fonte de lava",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_lava.png",
+    "grupos": [
+      "lava",
+      "liquid",
+      "igniter"
+    ]
+  },
+  {
+    "id": "default:leaves",
+    "nome": "Folhas",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_leaves.png",
+    "grupos": [
+      "snappy",
+      "leafdecay",
+      "oddly_breakable_by_hand",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:marram_grass_",
+    "nome": "Grama-estopo",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_marram_grass_",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "flora",
+      "attached_node",
+      "grass",
+      "marram_grass",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "default:marram_grass_1",
+    "nome": "Grama-estopo 1",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_marram_grass_1.png",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "flora",
+      "grass",
+      "marram_grass",
+      "attached_node",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:mese_crystal",
+    "nome": "Cristal de mese",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_mese_crystal.png",
+    "grupos": []
+  },
+  {
+    "id": "default:mese_crystal_fragment",
+    "nome": "Fragmento de cristal de mese",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_mese_crystal_fragment.png",
+    "grupos": []
+  },
+  {
+    "id": "default:meselamp",
+    "nome": "Lâmpada de mese",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_meselamp.png",
+    "grupos": []
+  },
+  {
+    "id": "default:mossycobble",
+    "nome": "Pedregulho com musgo",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mossycobble.png",
+    "grupos": []
+  },
+  {
+    "id": "default:obsidian",
+    "nome": "Obsidiana",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_obsidian.png",
+    "grupos": []
+  },
+  {
+    "id": "default:obsidian_block",
+    "nome": "Bloco de obsidiana",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_obsidian_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:obsidian_glass",
+    "nome": "Vidro de obsidiana",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_obsidian_glass.png",
+    "grupos": [
+      "cracky"
+    ]
+  },
+  {
+    "id": "default:obsidian_shard",
+    "nome": "Fragmento de obsidiana",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_obsidian_shard.png",
+    "grupos": []
+  },
+  {
+    "id": "default:obsidianbrick",
+    "nome": "Tijolo de obsidiana",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_obsidian_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:paper",
+    "nome": "Papel",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_paper.png",
+    "grupos": [
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:papyrus",
+    "nome": "Papiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_papyrus.png",
+    "grupos": [
+      "snappy",
+      "flammable",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:permafrost",
+    "nome": "Permafrost",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_permafrost.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:permafrost_with_moss",
+    "nome": "Permafrost com musgo",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_moss.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:permafrost_with_stones",
+    "nome": "Permafrost com pedras",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_permafrost.png",
+    "grupos": [
+      "terra"
+    ]
+  },
+  {
+    "id": "default:pine_bush_needles",
+    "nome": "Agulhas de arbusto de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_needles.png",
+    "grupos": [
+      "flammable",
+      "oddly_breakable_by_hand",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:pine_bush_sapling",
+    "nome": "Muda de arbusto de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_bush_sapling.png",
+    "grupos": [
+      "snappy",
+      "dig_immediate",
+      "flammable",
+      "attached_node",
+      "sapling"
+    ]
+  },
+  {
+    "id": "default:pine_bush_stem",
+    "nome": "Caule de arbusto de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_bush_stem.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:pine_needles",
+    "nome": "Agulhas de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_needles.png",
+    "grupos": [
+      "leafdecay",
+      "flammable",
+      "leaves",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:pine_sapling",
+    "nome": "Muda de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_sapling.png",
+    "grupos": [
+      "snappy",
+      "dig_immediate",
+      "flammable",
+      "attached_node",
+      "sapling"
+    ]
+  },
+  {
+    "id": "default:pine_tree",
+    "nome": "Pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_tree_top.png",
+    "grupos": [
+      "tree"
+    ]
+  },
+  {
+    "id": "default:pine_wood",
+    "nome": "Madeira de pinheiro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_pine_wood.png",
+    "grupos": [
+      "wood"
+    ]
+  },
+  {
+    "id": "default:sand",
+    "nome": "Areia",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_sand.png",
+    "grupos": [
+      "sand"
+    ]
+  },
+  {
+    "id": "default:sand_with_kelp",
+    "nome": "Areia com alga",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_kelp.png",
+    "grupos": [
+      "snappy",
+      "planta"
+    ]
+  },
+  {
+    "id": "default:sandstone",
+    "nome": "Arenito",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_sandstone.png",
+    "grupos": []
+  },
+  {
+    "id": "default:sandstone_block",
+    "nome": "Bloco de arenito",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_sandstone_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:sandstonebrick",
+    "nome": "Tijolo de arenito",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_sandstone_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:sapling",
+    "nome": "Muda de árvore",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_sapling.png",
+    "grupos": []
+  },
+  {
+    "id": "default:silver_sand",
+    "nome": "Areia prateada",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_silver_sand.png",
+    "grupos": [
+      "sand"
+    ]
+  },
+  {
+    "id": "default:silver_sandstone",
+    "nome": "Arenito prateado",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_silver_sandstone.png",
+    "grupos": []
+  },
+  {
+    "id": "default:silver_sandstone_block",
+    "nome": "Bloco de arenito prateado",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_silver_sandstone_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:silver_sandstone_brick",
+    "nome": "Tijolo de arenito prateado",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_silver_sandstone_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:snow",
+    "nome": "Neve",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_snowball.png",
+    "grupos": []
+  },
+  {
+    "id": "default:snowblock",
+    "nome": "Bloco de neve",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_snow.png",
+    "grupos": []
+  },
+  {
+    "id": "default:steel_ingot",
+    "nome": "Lingote de aço",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_steel_ingot.png",
+    "grupos": []
+  },
+  {
+    "id": "default:steelblock",
+    "nome": "Bloco de aço",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_steel_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stick",
+    "nome": "Graveto",
+    "descricao": "",
+    "categoria": "item",
+    "imagem": "default_stick.png",
+    "grupos": [
+      "stick",
+      "flammable"
+    ]
+  },
+  {
+    "id": "default:stone",
+    "nome": "Pedra",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_stone.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stone_block",
+    "nome": "Bloco de pedra",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_stone_block.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stone_with_coal",
+    "nome": "Pedra com carvão",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mineral_coal.png",
+    "grupos": []
+  },
+
+  {
+    "id": "default:stone_with_diamond",
+    "nome": "Pedra com diamante",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mineral_diamond.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stone_with_gold",
+    "nome": "Pedra com ouro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mineral_gold.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stone_with_iron",
+    "nome": "Pedra com ferro",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mineral_iron.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stone_with_mese",
+    "nome": "Pedra com mese",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_mineral_mese.png",
+    "grupos": []
+  },
+  {
+    "id": "default:stonebrick",
+    "nome": "Tijolo de pedra",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_stone_brick.png",
+    "grupos": []
+  },
+  {
+    "id": "default:torch",
+    "nome": "Tocha",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_torch_on_floor.png",
+    "grupos": [
+      "choppy",
+      "dig_immediate",
+      "flammable",
+      "attached_node",
+      "torch"
+    ]
+  },
+  {
+    "id": "default:tree",
+    "nome": "Árvore",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_tree_top.png",
+    "grupos": [
+      "tree"
+    ]
+  },
+  {
+    "id": "default:water_source",
+    "nome": "Fonte de água",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_water.png",
+    "grupos": [
+      "water",
+      "liquid",
+      "cools_lava"
+    ]
+  },
+  {
+    "id": "default:wood",
+    "nome": "Madeira",
+    "descricao": "",
+    "categoria": "bloco",
+    "imagem": "default_wood.png",
+    "grupos": [
+      "wood"
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv1",
+    "nome": "Frasco Eletrico NV.1",
+    "descricao": "Frasco que causa dano elemental de ar NV.1 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_eletrico_1.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv2",
+    "nome": "Frasco Eletrico NV.2",
+    "descricao": "Frasco que causa dano elemental de ar NV.2 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_eletrico_2.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv3",
+    "nome": "Frasco Eletrico NV.3",
+    "descricao": "Frasco que causa dano elemental de ar NV.3 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_eletrico_3.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv4",
+    "nome": "Frasco Eletrico NV.4",
+    "descricao": "Frasco que causa dano elemental de ar NV.4 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_eletrico_4.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv1",
+    "nome": "Frasco De Nevasca NV.1",
+    "descricao": "Frasco que causa dano elemental de água NV.1 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_nevasca_1.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv2",
+    "nome": "Frasco De Nevasca NV.2",
+    "descricao": "Frasco que causa dano elemental de água NV.2 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_nevasca_2.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv3",
+    "nome": "Frasco De Nevasca NV.3",
+    "descricao": "Frasco que causa dano elemental de água NV.3 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_nevasca_3.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv4",
+    "nome": "Frasco De Nevasca NV.4",
+    "descricao": "Frasco que causa dano elemental de água NV.4 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_nevasca_4.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv1",
+    "nome": "Frasco Do Tremor NV.1",
+    "descricao": "Frasco que causa dano elemental de terra NV.1 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_tremor_nv_1.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv2",
+    "nome": "Frasco Do Tremor NV.2",
+    "descricao": "Frasco que causa dano elemental de terra NV.2 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_tremor_nv_2.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv3",
+    "nome": "Frasco Do Tremor NV.3",
+    "descricao": "Frasco que causa dano elemental de terra NV.3 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_tremor_nv_3.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv4",
+    "nome": "Frasco Do Tremor NV.4",
+    "descricao": "Frasco que causa dano elemental de terra NV.4 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_tremor_nv_4.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv1",
+    "nome": "Frasco Incendiario NV.1",
+    "descricao": "Frasco que causa dano elemental de fogo NV.1 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_fogo_nv_1.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv2",
+    "nome": "Frasco Incendiario NV.2",
+    "descricao": "Frasco que causa dano elemental de fogo NV.2 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_fogo_nv_2.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv3",
+    "nome": "Frasco Incendiario NV.3",
+    "descricao": "Frasco que causa dano elemental de fogo NV.3 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_fogo_nv_3.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv4",
+    "nome": "Frasco Incendiario NV.4",
+    "descricao": "Frasco que causa dano elemental de fogo NV.4 em área",
+    "categoria": "item",
+    "imagem": "frasco_quimico_fogo_nv_4.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_efeitos:antialergico",
+    "nome": "Antialérgico - cura alergia",
+    "descricao": "Antialérgico - cura alergia",
+    "categoria": "item",
+    "imagem": "cura_antialergico.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_efeitos:antibiotico",
+    "nome": "Antibiótico - cura infecção",
+    "descricao": "Antibiótico - cura infecção",
+    "categoria": "item",
+    "imagem": "cura_antibiotico.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_efeitos:desintoxicante",
+    "nome": "Desintoxicante - cura intoxicação",
+    "descricao": "Desintoxicante - cura intoxicação",
+    "categoria": "item",
+    "imagem": "cura_desintoxicante.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_efeitos:vitamina",
+    "nome": "Vitamina - cura lentidão",
+    "descricao": "Vitamina - cura lentidão",
+    "categoria": "item",
+    "imagem": "cura_lentidao.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_ferramenta:bancada_energia",
+    "nome": "Bancada Refino Energético",
+    "descricao": "Bancada de Refino Energético",
+    "categoria": "bloco",
+    "imagem": "bancada_energia.png",
+    "grupos": [
+      "cracky",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:cabeca_ferramenta",
+    "nome": "Cabeça Ferramenta",
+    "descricao": "Cabeça de Ferramenta",
+    "categoria": "item",
+    "imagem": "cabeca_ferramenta.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_ferramenta:cabo_ferramenta",
+    "nome": "Cabo Ferramenta",
+    "descricao": "Cabo de Ferramenta",
+    "categoria": "ferramenta",
+    "imagem": "cabo_ferramenta.png",
+    "grupos": [
+      "fleshy"
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:energia_avancada",
+    "nome": "Núcleo Energético Avançado",
+    "descricao": "Núcleo Energético Avançado",
+    "categoria": "item",
+    "imagem": "energia_avancada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_1",
+    "nome": "Ferramenta Energética - 1",
+    "descricao": "Ferramenta Energética - ",
+    "categoria": "ferramenta",
+    "imagem": "pick_x_0.png",
+    "grupos": [
+      "ferramenta_energetica",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_2",
+    "nome": "Ferramenta Energética - 2",
+    "descricao": "Ferramenta Energética - ",
+    "categoria": "ferramenta",
+    "imagem": "pick_y_0.png",
+    "grupos": [
+      "ferramenta_energetica",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_3",
+    "nome": "Ferramenta Energética - 2",
+    "descricao": "Ferramenta Energética - ",
+    "categoria": "ferramenta",
+    "imagem": "pick_z_0.png",
+    "grupos": [
+      "ferramenta_energetica",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "syggncod_fornalha:fornalha",
+    "nome": "Fornalha Syggcod",
+    "descricao": "Fornalha Syggcod",
+    "categoria": "bloco",
+    "imagem": "fornalha.png",
+    "grupos": [
+      "cracky",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:coletor_sygglings",
+    "nome": "Coletor Insetos Sygglings",
+    "descricao": "Coletor de Insetos Sygglings. Usado em uma colméia nativa para tentar capturar um inseto Syggling.",
+    "categoria": "item",
+    "imagem": "sygglings_coletor.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:colmeia",
+    "nome": "Colmeia",
+    "descricao": "Colmeia. Permite cultivar um inseto Syggling para produzir recursos.",
+    "categoria": "bloco",
+    "imagem": "sygglings_colmeia.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:colmeia_silvestre",
+    "nome": "Colmeia Silvestre",
+    "descricao": "Colmeia Silvestre. Encontrada na natureza. Nela é usado o item coletor para tentar capturar um inseto Syggling.",
+    "categoria": "bloco",
+    "imagem": "sygglings_colmeia_silvestre.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:estacao_reproducao",
+    "nome": "Estação Reprodução",
+    "descricao": "Estação de Reprodução. Permite a inserção de dois Sygglings para realizar a reprodução e gerar um ovo que ao ser incubado e alimentado gerará um novo inseto.",
+    "categoria": "bloco",
+    "imagem": "sygglings_estacao_reproducao.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:feromonio",
+    "nome": "Feromônio Reprodutor",
+    "descricao": "Feromônio Reprodutor. Consumível necessário para reprodução de insetos Sygglings. Vendido por NPC.",
+    "categoria": "item",
+    "imagem": "sygglings_feromonio.png",
+    "grupos": [
+      "sygglings_consumivel_reproducao"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:incubadora",
+    "nome": "Incubadora",
+    "descricao": "Incubadora. Permite incubar ovos até ser tornarem um inseto Sygglings.",
+    "categoria": "bloco",
+    "imagem": "sygglings_incubadora.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:ovo",
+    "nome": "Ovo Syggling",
+    "descricao": "Ovo de Syggling. Após incubado se torna um inseto Syggling.",
+    "categoria": "item",
+    "imagem": "sygglings_ovo.png",
+    "grupos": [
+      "sygglings_ovo"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:racao_basica",
+    "nome": "Ração Básica",
+    "descricao": "Ração Básica. Alimento para Sygglings. Fornece 25 pontos de alimentação.",
+    "categoria": "item",
+    "imagem": "sygglings_racao_basica.png",
+    "grupos": [
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:racao_nutritiva",
+    "nome": "Ração Nutritiva",
+    "descricao": "Ração Nutritiva. Alimento para Sygglings. Fornece 50 pontos de alimentação.",
+    "categoria": "item",
+    "imagem": "sygglings_racao_nutritiva.png",
+    "grupos": [
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:cera",
+    "nome": "Cera de Syggling",
+    "descricao": "Cera de Syggling - produzida por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_cera.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:fibra",
+    "nome": "Fibra de Syggling",
+    "descricao": "Fibra de Syggling - produzida por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_fibra.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:mel",
+    "nome": "Mel de Syggling",
+    "descricao": "Mel de Syggling - produzido por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_mel.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:resina",
+    "nome": "Resina de Syggling",
+    "descricao": "Resina de Syggling - produzida por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_resina.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:seiva",
+    "nome": "Seiva de Syggling",
+    "descricao": "Seiva de Syggling - produzida por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_seiva.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_insetos_sygglings:teia",
+    "nome": "Teia de Syggling",
+    "descricao": "Teia de Syggling - produzida por um inseto MSK",
+    "categoria": "item",
+    "imagem": "sygglings_teia.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:algodao",
+    "nome": "Algodão",
+    "descricao": "Algodão",
+    "categoria": "item",
+    "imagem": "algodao.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:caule_oleo",
+    "nome": "Caule com óleo vegetal",
+    "descricao": "Caule com óleo vegetal",
+    "categoria": "item",
+    "imagem": "caule_oleo.png",
+    "grupos": [
+      "planta"
+    ]
+  },
+  {
+    "id": "syggncod_itens:cristal_agua_planta",
+    "nome": "Cristal Elemental Água",
+    "descricao": "Cristal Elemental de Água",
+    "categoria": "bloco",
+    "imagem": "cristal_agua.png",
+    "grupos": [
+      "flora",
+      "attached_node"
+    ]
+  },
+  {
+    "id": "syggncod_itens:cristal_ar_planta",
+    "nome": "Cristal Elemental Ar",
+    "descricao": "Cristal Elemental de Ar",
+    "categoria": "bloco",
+    "imagem": "cristal_ar.png",
+    "grupos": [
+      "flora",
+      "attached_node"
+    ]
+  },
+  {
+    "id": "syggncod_itens:cristal_fogo_planta",
+    "nome": "Cristal Elemental Fogo",
+    "descricao": "Cristal Elemental de Fogo",
+    "categoria": "bloco",
+    "imagem": "cristal_fogo.png",
+    "grupos": [
+      "flora",
+      "attached_node"
+    ]
+  },
+  {
+    "id": "syggncod_itens:cristal_terra_planta",
+    "nome": "Cristal Elemental Terra",
+    "descricao": "Cristal Elemental de Terra",
+    "categoria": "bloco",
+    "imagem": "cristal_terra.png",
+    "grupos": [
+      "flora",
+      "attached_node"
+    ]
+  },
+  {
+    "id": "syggncod_itens:cubo_gelo",
+    "nome": "Cubo gelo",
+    "descricao": "Cubo de gelo",
+    "categoria": "item",
+    "imagem": "cubo_gelo.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:dente",
+    "nome": "Dente",
+    "descricao": "Dente",
+    "categoria": "item",
+    "imagem": "dente.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:fragmento_agua",
+    "nome": "Fragmento Cristal Água",
+    "descricao": "Fragmento de Cristal da Água",
+    "categoria": "item",
+    "imagem": "fragmento_agua.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:fragmento_ar",
+    "nome": "Fragmento Cristal Ar",
+    "descricao": "Fragmento de Cristal do Ar",
+    "categoria": "item",
+    "imagem": "fragmento_ar.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:fragmento_fogo",
+    "nome": "Fragmento Cristal Fogo",
+    "descricao": "Fragmento de Cristal do Fogo",
+    "categoria": "item",
+    "imagem": "fragmento_fogo.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:fragmento_terra",
+    "nome": "Fragmento Cristal Terra",
+    "descricao": "Fragmento de Cristal da Terra",
+    "categoria": "item",
+    "imagem": "fragmento_terra.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:frasco_agua",
+    "nome": "Frasco Água",
+    "descricao": "Frasco de Água",
+    "categoria": "item",
+    "imagem": "frasco_agua.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:frasco_alcool",
+    "nome": "Frasco Álcool",
+    "descricao": "Frasco de Álcool. É fabricado na fornalha",
+    "categoria": "item",
+    "imagem": "frasco_alcool.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:frasco_vazio",
+    "nome": "Frasco Vazio",
+    "descricao": "Frasco Vazio",
+    "categoria": "item",
+    "imagem": "frasco_vazio.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:linha",
+    "nome": "Linha",
+    "descricao": "Linha",
+    "categoria": "item",
+    "imagem": "linha.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:pano_rasgado",
+    "nome": "Pano Rasgado",
+    "descricao": "Pano Rasgado",
+    "categoria": "item",
+    "imagem": "pano_rasgado.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:pedaco_carvao",
+    "nome": "Pedaço carvão",
+    "descricao": "Pedaço de carvão",
+    "categoria": "item",
+    "imagem": "pedaco_carvao.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:pedaco_diamante",
+    "nome": "Pedaço diamante",
+    "descricao": "Pedaço de diamante",
+    "categoria": "item",
+    "imagem": "pedaco_diamante.png",
+    "grupos": [
+      "pedaco_minerio"
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_ferro",
+    "nome": "Pedaço ferro",
+    "descricao": "Pedaço de ferro",
+    "categoria": "item",
+    "imagem": "pedaco_ferro.png",
+    "grupos": [
+      "pedaco_minerio"
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_ouro",
+    "nome": "Pedaço ouro",
+    "descricao": "Pedaço de ouro",
+    "categoria": "item",
+    "imagem": "pedaco_ouro.png",
+    "grupos": [
+      "pedaco_minerio"
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedra_syggncod",
+    "nome": "Pedra Syggncod",
+    "descricao": "Pedra Syggncod",
+    "categoria": "item",
+    "imagem": "pedra_syggncod.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:po_dente",
+    "nome": "Pó Dente",
+    "descricao": "Pó de Dente",
+    "categoria": "item",
+    "imagem": "po_dente.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:po_syggncod",
+    "nome": "Pó Syggncod",
+    "descricao": "Pó de Syggncod",
+    "categoria": "item",
+    "imagem": "po_syggncod.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:reagente_natural",
+    "nome": "Reagente Natural",
+    "descricao": "Reagente Natural",
+    "categoria": "item",
+    "imagem": "reagente_natural.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:reagente_rochoso",
+    "nome": "Reagente Rochoso",
+    "descricao": "Reagente Rochoso",
+    "categoria": "item",
+    "imagem": "reagente_rochoso.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:reagente_runico",
+    "nome": "Reagente Runico",
+    "descricao": "Reagente Runico",
+    "categoria": "item",
+    "imagem": "reagente_runico.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:resina_toxica",
+    "nome": "Resina Tóxica",
+    "descricao": "Resina Tóxica",
+    "categoria": "item",
+    "imagem": "resina_toxica.png",
+    "grupos": [
+      "planta"
+    ]
+  },
+  {
+    "id": "syggncod_itens:syggncod_catalizada",
+    "nome": "Syggncod Catalizada",
+    "descricao": "Syggncod Catalizada",
+    "categoria": "item",
+    "imagem": "syggncod_catalizada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_catalizada_liquida",
+    "nome": "Syggncod Catalizada Liquida",
+    "descricao": "Syggncod Catalizada Liquida",
+    "categoria": "item",
+    "imagem": "syggncod_catalizada_liquida.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_estabilizada",
+    "nome": "Syggncod Estabilizada",
+    "descricao": "Syggncod Estabilizada",
+    "categoria": "item",
+    "imagem": "syggncod_estabilizada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_estabilizada_liquida",
+    "nome": "Syggncod Estabilizada Liquida",
+    "descricao": "Syggncod Estabilizada Liquida",
+    "categoria": "item",
+    "imagem": "syggncod_estabilizada_liquida.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_refinada",
+    "nome": "Syggncod Refinada",
+    "descricao": "Syggncod Refinada",
+    "categoria": "item",
+    "imagem": "syggncod_refinada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_refinada_liquida",
+    "nome": "Syggncod Refinada Liquida",
+    "descricao": "Syggncod Refinada Liquida",
+    "categoria": "item",
+    "imagem": "syggncod_refinada_liquida.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_saturada",
+    "nome": "Syggncod Saturada",
+    "descricao": "Syggncod Saturada",
+    "categoria": "item",
+    "imagem": "syggncod_saturada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:syggncod_saturada_liquida",
+    "nome": "Syggncod Saturada Liquida",
+    "descricao": "Syggncod Saturada Liquida",
+    "categoria": "item",
+    "imagem": "syggncod_saturada_liquida.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:tecido",
+    "nome": "Tecido",
+    "descricao": "Tecido",
+    "categoria": "item",
+    "imagem": "tecido.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_itens:tripe_acampamento",
+    "nome": "Tripé Acampamento",
+    "descricao": "Tripé de Acampamento(Salva ponto de retorno)",
+    "categoria": "bloco",
+    "imagem": "tripe.png",
+    "grupos": [
+      "snappy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_mascara:bancada_insignia",
+    "nome": "Bancada Aprimoramento Insígnias",
+    "descricao": "Bancada de Aprimoramento de Insígnias",
+    "categoria": "bloco",
+    "imagem": "bancada_insiginia_topo.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_mascara:bancada_mascara",
+    "nome": "Bancada Mascara",
+    "descricao": "Bancada de Mascara. Pemite abrir slots em uma máscara usando um item perfurador. Permite consertar uma mascara danificada usando kit de reparo.",
+    "categoria": "bloco",
+    "imagem": "bancada_mascara_cima.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_mascara:gel_sinaptico",
+    "nome": "Gel Sináptico",
+    "descricao": "Gel Sináptico",
+    "categoria": "item",
+    "imagem": "gel_sinaptico.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:insignia",
+    "nome": "Insígnia Biocondutora",
+    "descricao": "Insígnia Biocondutora. Equipável em slot de máscara. ",
+    "categoria": "item",
+    "imagem": "insignia.png",
+    "grupos": [
+      "insignia"
+    ]
+  },
+  {
+    "id": "syggncod_mascara:kit_reparo",
+    "nome": "Kit Reparo",
+    "descricao": "Kit de Reparo",
+    "categoria": "item",
+    "imagem": "kit_reparo.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:madeira_ancestral",
+    "nome": "Madeira Ancestral",
+    "descricao": "Madeira Ancestral",
+    "categoria": "item",
+    "imagem": "madeira_ancestral.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:mascara_base",
+    "nome": "Mascara",
+    "descricao": "Mascara",
+    "categoria": "item",
+    "imagem": "mascara_base.png",
+    "grupos": [
+      "mascara",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_1",
+    "nome": "Material Sygg-MSK-1",
+    "descricao": "Material Sygg-MSK-1",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_1.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_2",
+    "nome": "Material Sygg-MSK-2",
+    "descricao": "Material Sygg-MSK-2",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_2.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_3",
+    "nome": "Material Sygg-MSK-3",
+    "descricao": "Material Sygg-MSK-3",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_3.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_4",
+    "nome": "Material Sygg-MSK-4",
+    "descricao": "Material Sygg-MSK-4",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_4.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_5",
+    "nome": "Material Sygg-MSK-5",
+    "descricao": "Material Sygg-MSK-5",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_5.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:material_sygg_msk_6",
+    "nome": "Material Sygg-MSK-6",
+    "descricao": "Material Sygg-MSK-6",
+    "categoria": "item",
+    "imagem": "material_sygg_msk_6.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:molde_mascara",
+    "nome": "Molde mascara",
+    "descricao": "Molde de mascara(Usado na fabricação de mascaras)",
+    "categoria": "item",
+    "imagem": "molde_mascara.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:nucleo_biomolecular",
+    "nome": "Núcleo Biomolecular",
+    "descricao": "Núcleo Biomolecular. Permite aprimorar uma insígnia para aumentar seus atributos. Usando em bancada de insígnia",
+    "categoria": "item",
+    "imagem": "nucleo_biomolecular.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mascara:perfurador",
+    "nome": "Perfurador",
+    "descricao": "Perfurador",
+    "categoria": "item",
+    "imagem": "perfurador.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_mob:massa_indestrutivel",
+    "nome": "Balde contendo uma massa indestrutível",
+    "descricao": "Balde contendo uma massa indestrutível",
+    "categoria": "item",
+    "imagem": "massa_indestrutivel.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_npc:expositor",
+    "nome": "Expositor",
+    "descricao": "Expositor",
+    "categoria": "bloco",
+    "imagem": "textura_expositor_vazio.png",
+    "grupos": [
+      "choppy",
+      "oddly_breakable_by_hand",
+      "not_in_creative_inventory"
+    ]
+  },
+  {
+    "id": "syggncod_npc:soro_regenerativo",
+    "nome": "Soro Regenerativo",
+    "descricao": "Soro Regenerativo",
+    "categoria": "item",
+    "imagem": "soro_regenerativo.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_mob:bau_militar",
+    "nome": "Baú Militar",
+    "descricao": "Baú que é encontrado no mundo. Precisa da chave para abrir. Após aberto se auto destrói",
+    "categoria": "item",
+    "imagem": "textura_bau_chave_topo.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_arma:faca_militar",
+    "nome": "Faca Militar",
+    "descricao": "Faca militar para combate corpo a corpo. Possui slot para equipar fragmentos elementais",
+    "categoria": "arma",
+    "imagem": "faca_militar.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_arma:faca_madeira",
+    "nome": "Faca De Madeira",
+    "descricao": "Faca de madeira para combate corpo a corpo.",
+    "categoria": "arma",
+    "imagem": "faca_madeira.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:adubo",
+    "nome": "Adubo",
+    "descricao": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.",
+    "categoria": "item",
+    "imagem": "adubo.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:bloco_solo_adubado",
+    "nome": "Bloco Solo Adubado",
+    "descricao": "Bloco Solo Adubado",
+    "categoria": "bloco",
+    "imagem": "bloco_solo_top.png",
+    "grupos": [
+      "crumbly",
+      "soil",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_feroudia",
+    "nome": "Bolo Feroudia",
+    "descricao": "Bolo de Feroudia",
+    "categoria": "item",
+    "imagem": "bolo_feroudia.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:bolo_luminerva",
+    "nome": "Bolo Luminerva",
+    "descricao": "Bolo de Luminerva",
+    "categoria": "item",
+    "imagem": "bolo_luminerva.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:bolo_noxflora",
+    "nome": "Bolo Noxflora",
+    "descricao": "Bolo de Noxflora",
+    "categoria": "item",
+    "imagem": "bolo_noxflora.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:bolo_sanavita",
+    "nome": "Bolo Sanavita",
+    "descricao": "Bolo de Sanavita",
+    "categoria": "item",
+    "imagem": "bolo_sanavita.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:bolo_verdalma",
+    "nome": "Bolo Verdalma",
+    "descricao": "Bolo de Verdalma",
+    "categoria": "item",
+    "imagem": "bolo_verdalma.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:broto_feroudia",
+    "nome": "Broto Floral Feroudia",
+    "descricao": "Broto Floral de Feroudia",
+    "categoria": "item",
+    "imagem": "broto_feroudia.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:broto_luminerva",
+    "nome": "Broto Floral Luminerva",
+    "descricao": "Broto Floral de Luminerva",
+    "categoria": "item",
+    "imagem": "broto_luminerva.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:broto_noxflora",
+    "nome": "Broto Floral Noxflora",
+    "descricao": "Broto Floral de Noxflora",
+    "categoria": "item",
+    "imagem": "broto_noxflora.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:broto_sanavita",
+    "nome": "Broto Floral Sanavita",
+    "descricao": "Broto Floral de Sanavita",
+    "categoria": "item",
+    "imagem": "broto_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:broto_verdalma",
+    "nome": "Broto Floral Verdalma",
+    "descricao": "Broto Floral de Verdalma",
+    "categoria": "item",
+    "imagem": "broto_verdalma.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:caule_feroudia",
+    "nome": "Caule Feroudia",
+    "descricao": "Caule de Feroudia",
+    "categoria": "item",
+    "imagem": "caule_feroudia.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:caule_luminerva",
+    "nome": "Caule Luminerva",
+    "descricao": "Caule de Luminerva",
+    "categoria": "item",
+    "imagem": "caule_luminerva.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:caule_noxflora",
+    "nome": "Caule Noxflora",
+    "descricao": "Caule de Noxflora",
+    "categoria": "item",
+    "imagem": "caule_noxflora.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:caule_sanavita",
+    "nome": "Caule Sanavita",
+    "descricao": "Caule de Sanavita",
+    "categoria": "item",
+    "imagem": "caule_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:caule_verdalma",
+    "nome": "Caule Verdalma",
+    "descricao": "Caule de Verdalma",
+    "categoria": "item",
+    "imagem": "caule_verdalma.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:farinha",
+    "nome": "Farinha",
+    "descricao": "Farinha",
+    "categoria": "item",
+    "imagem": "farinha.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:flor_feroudia",
+    "nome": "Flor Feroudia",
+    "descricao": "Flor de Feroudia",
+    "categoria": "item",
+    "imagem": "flor_feroudia.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:flor_luminerva",
+    "nome": "Flor Luminerva",
+    "descricao": "Flor de Luminerva",
+    "categoria": "item",
+    "imagem": "flor_luminerva.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:flor_noxflora",
+    "nome": "Flor Noxflora",
+    "descricao": "Flor de Noxflora",
+    "categoria": "item",
+    "imagem": "flor_noxflora.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:flor_sanavita",
+    "nome": "Flor Sanavita",
+    "descricao": "Flor de Sanavita",
+    "categoria": "item",
+    "imagem": "flor_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:flor_verdalma",
+    "nome": "Flor Verdalma",
+    "descricao": "Flor de Verdalma",
+    "categoria": "item",
+    "imagem": "flor_verdalma.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fogao_refino",
+    "nome": "Fogao Refino Comida",
+    "descricao": "Fogao de Refino de Comida",
+    "categoria": "bloco",
+    "imagem": "fogao_comida.png",
+    "grupos": [
+      "cracky",
+      "oddly_breakable_by_hand"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:folha_feroudia",
+    "nome": "Folha Feroudia",
+    "descricao": "Folha de Feroudia",
+    "categoria": "item",
+    "imagem": "folha_feroudia.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:folha_luminerva",
+    "nome": "Folha Luminerva",
+    "descricao": "Folha de Luminerva",
+    "categoria": "item",
+    "imagem": "folha_luminerva.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:folha_noxflora",
+    "nome": "Folha Noxflora",
+    "descricao": "Folha de Noxflora",
+    "categoria": "item",
+    "imagem": "folha_noxflora.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:folha_sanavita",
+    "nome": "Folha Sanavita",
+    "descricao": "Folha de Sanavita",
+    "categoria": "item",
+    "imagem": "folha_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:folha_verdalma",
+    "nome": "Folha Verdalma",
+    "descricao": "Folha de Verdalma",
+    "categoria": "item",
+    "imagem": "folha_verdalma.png",
+    "grupos": [
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fruto_feroudia",
+    "nome": "Fruto Feroudia",
+    "descricao": "Fruto de Feroudia",
+    "categoria": "item",
+    "imagem": "fruto_feroudia.png",
+    "grupos": [
+      "frutos",
+      "aprimora_comida",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fruto_luminerva",
+    "nome": "Fruto Luminerva",
+    "descricao": "Fruto de Luminerva",
+    "categoria": "item",
+    "imagem": "fruto_luminerva.png",
+    "grupos": [
+      "frutos",
+      "aprimora_comida",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fruto_noxflora",
+    "nome": "Fruto Noxflora",
+    "descricao": "Fruto de Noxflora",
+    "categoria": "item",
+    "imagem": "fruto_noxflora.png",
+    "grupos": [
+      "frutos",
+      "aprimora_comida",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fruto_sanavita",
+    "nome": "Fruto Sanavita",
+    "descricao": "Fruto de Sanavita",
+    "categoria": "item",
+    "imagem": "fruto_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "frutos",
+      "aprimora_comida",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fruto_verdalma",
+    "nome": "Fruto Verdalma",
+    "descricao": "Fruto de Verdalma",
+    "categoria": "item",
+    "imagem": "fruto_verdalma.png",
+    "grupos": [
+      "frutos",
+      "aprimora_comida",
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_feroudia",
+    "nome": "Geleia Fruto Feroudia",
+    "descricao": "Geleia de Fruto de Feroudia",
+    "categoria": "item",
+    "imagem": "geleia_feroudia.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:geleia_luminerva",
+    "nome": "Geleia Fruto Luminerva",
+    "descricao": "Geleia de Fruto de Luminerva",
+    "categoria": "item",
+    "imagem": "geleia_luminerva.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:geleia_noxflora",
+    "nome": "Geleia Fruto Noxflora",
+    "descricao": "Geleia de Fruto de Noxflora",
+    "categoria": "item",
+    "imagem": "geleia_noxflora.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:geleia_sanavita",
+    "nome": "Geleia Fruto Sanavita",
+    "descricao": "Geleia de Fruto de Sanavita",
+    "categoria": "item",
+    "imagem": "geleia_sanavita.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:geleia_verdalma",
+    "nome": "Geleia Fruto Verdalma",
+    "descricao": "Geleia de Fruto de Verdalma",
+    "categoria": "item",
+    "imagem": "geleia_verdalma.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:raiz_feroudia",
+    "nome": "Raiz Feroudia",
+    "descricao": "Raiz de Feroudia",
+    "categoria": "item",
+    "imagem": "raiz_feroudia.png",
+    "grupos": [
+      "raiz",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:raiz_luminerva",
+    "nome": "Raiz Luminerva",
+    "descricao": "Raiz de Luminerva",
+    "categoria": "item",
+    "imagem": "raiz_luminerva.png",
+    "grupos": [
+      "raiz",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:raiz_noxflora",
+    "nome": "Raiz Noxflora",
+    "descricao": "Raiz de Noxflora",
+    "categoria": "item",
+    "imagem": "raiz_noxflora.png",
+    "grupos": [
+      "raiz",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:raiz_sanavita",
+    "nome": "Raiz Sanavita",
+    "descricao": "Raiz de Sanavita",
+    "categoria": "item",
+    "imagem": "raiz_sanavita.png",
+    "grupos": [
+      "sanavita",
+      "raiz",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:raiz_verdalma",
+    "nome": "Raiz Verdalma",
+    "descricao": "Raiz de Verdalma",
+    "categoria": "item",
+    "imagem": "raiz_verdalma.png",
+    "grupos": [
+      "raiz",
+      "aprimora_comida"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:salada_frutas",
+    "nome": "Salada Frutas",
+    "descricao": "Salada de Frutas",
+    "categoria": "item",
+    "imagem": "salada_frutas.png",
+    "grupos": [
+      "sygglings_alimento"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:semente_genetica",
+    "nome": "Semente Genética",
+    "descricao": "Semente Genética",
+    "categoria": "item",
+    "imagem": "semente_genetica.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:suco_feroudia",
+    "nome": "Suco Feroudia",
+    "descricao": "Suco de Feroudia",
+    "categoria": "item",
+    "imagem": "suco_feroudia.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_luminerva",
+    "nome": "Suco Luminerva",
+    "descricao": "Suco de Luminerva",
+    "categoria": "item",
+    "imagem": "suco_luminerva.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_noxflora",
+    "nome": "Suco Noxflora",
+    "descricao": "Suco de Noxflora",
+    "categoria": "item",
+    "imagem": "suco_noxflora.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_sanavita",
+    "nome": "Suco Sanavita",
+    "descricao": "Suco de Sanavita",
+    "categoria": "item",
+    "imagem": "suco_sanavita.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_verdalma",
+    "nome": "Suco Verdalma",
+    "descricao": "Suco de Verdalma",
+    "categoria": "item",
+    "imagem": "suco_verdalma.png",
+    "grupos": [
+      "npc_heal"
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_feroudia",
+    "nome": "Torta De Feroudia",
+    "descricao": "Torta fabricada com  ingredientes da planta Feroudia. Essa torna pode ser refinada em um fogão de refino de comidas.",
+    "categoria": "comida",
+    "imagem": "torta_feroudia.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:torta_sanavita",
+    "nome": "Torta De Sanavita",
+    "descricao": "Torta fabricada com  ingredientes da planta Sanavita. Essa torna pode ser refinada em um fogão de refino de comidas.",
+    "categoria": "comida",
+    "imagem": "torta_sanavita.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:torta_noxflora",
+    "nome": "Torta De Noxflora",
+    "descricao": "Torta fabricada com  ingredientes da planta Noxflora. Essa torna pode ser refinada em um fogão de refino de comidas.",
+    "categoria": "comida",
+    "imagem": "torta_noxflora.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:torta_verdalma",
+    "nome": "Torta De Verdalma",
+    "descricao": "Torta fabricada com  ingredientes da planta Verdalma. Essa torna pode ser refinada em um fogão de refino de comidas.",
+    "categoria": "comida",
+    "imagem": "torta_verdalma.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:torta_luminerva",
+    "nome": "Torta De Luminerva",
+    "descricao": "Torta fabricada com  ingredientes da planta Luminerva. Essa torna pode ser refinada em um fogão de refino de comidas.",
+    "categoria": "comida",
+    "imagem": "torta_luminerva.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_sementes:torta_queimada",
+    "nome": "Torta Queimada",
+    "descricao": "Torta Queimada",
+    "categoria": "item",
+    "imagem": "torta_queimada.png",
+    "grupos": []
+  },
+  {
+    "id": "syggncod_terrenos:olho_guardiao",
+    "nome": "Olho Guardião Terra",
+    "descricao": "Olho do Guardião da Terra",
+    "categoria": "ferramenta",
+    "imagem": "olho_guardiao.png",
+    "grupos": []
+  }
+]

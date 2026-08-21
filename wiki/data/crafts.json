@@ -1,0 +1,3682 @@
+[
+  {
+    "id": "default:acacia_wood",
+    "resultado": "default:acacia_wood",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:acacia_tree",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:acacia_wood",
+    "resultado": "default:acacia_wood",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:acacia_bush_stem",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:aspen_wood",
+    "resultado": "default:aspen_wood",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:aspen_tree",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:book",
+    "resultado": "default:book",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:paper",
+        null,
+        null
+      ],
+      [
+        "default:paper",
+        null,
+        null
+      ],
+      [
+        "default:paper",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:brick",
+    "resultado": "default:brick",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:clay_brick",
+        "default:clay_brick",
+        null
+      ],
+      [
+        "default:clay_brick",
+        "default:clay_brick",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:bush_leaves",
+    "resultado": "default:bush_leaves",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:planta",
+        "group:planta",
+        "group:planta"
+      ],
+      [
+        "group:planta",
+        "group:planta",
+        "group:planta"
+      ],
+      [
+        "group:planta",
+        "group:planta",
+        "group:planta"
+      ]
+    ]
+  },
+  {
+    "id": "default:chest",
+    "resultado": "default:chest",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        null,
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ]
+    ]
+  },
+  {
+    "id": "default:chest_locked",
+    "resultado": "default:chest_locked",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "default:steel_ingot",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ]
+    ]
+  },
+  {
+    "id": "default:chest_locked",
+    "resultado": "default:chest_locked",
+    "quantidade": 1,
+    "tipo": "shapeless",
+    "grade": [
+      [
+        "default:chest",
+        "default:steel_ingot",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:clay",
+    "resultado": "default:clay",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:clay_lump",
+        "default:clay_lump",
+        null
+      ],
+      [
+        "default:clay_lump",
+        "default:clay_lump",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:clay_brick",
+    "resultado": "default:clay_brick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:brick",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:clay_lump",
+    "resultado": "default:clay_lump",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:clay",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:coal_lump",
+    "resultado": "default:coal_lump",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:coalblock",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:coalblock",
+    "resultado": "default:coalblock",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:coal_lump",
+        "default:coal_lump",
+        "default:coal_lump"
+      ],
+      [
+        "default:coal_lump",
+        "default:coal_lump",
+        "default:coal_lump"
+      ],
+      [
+        "default:coal_lump",
+        "default:coal_lump",
+        "default:coal_lump"
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_sand",
+    "resultado": "default:desert_sand",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_sandstone",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_sandstone",
+    "resultado": "default:desert_sandstone",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_sand",
+        "default:desert_sand",
+        null
+      ],
+      [
+        "default:desert_sand",
+        "default:desert_sand",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_sandstone_block",
+    "resultado": "default:desert_sandstone_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_sandstone",
+        "default:desert_sandstone",
+        "default:desert_sandstone"
+      ],
+      [
+        "default:desert_sandstone",
+        "default:desert_sandstone",
+        "default:desert_sandstone"
+      ],
+      [
+        "default:desert_sandstone",
+        "default:desert_sandstone",
+        "default:desert_sandstone"
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_sandstone_brick",
+    "resultado": "default:desert_sandstone_brick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_sandstone",
+        "default:desert_sandstone",
+        null
+      ],
+      [
+        "default:desert_sandstone",
+        "default:desert_sandstone",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_stone_block",
+    "resultado": "default:desert_stone_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_stone",
+        "default:desert_stone",
+        "default:desert_stone"
+      ],
+      [
+        "default:desert_stone",
+        "default:desert_stone",
+        "default:desert_stone"
+      ],
+      [
+        "default:desert_stone",
+        "default:desert_stone",
+        "default:desert_stone"
+      ]
+    ]
+  },
+  {
+    "id": "default:desert_stonebrick",
+    "resultado": "default:desert_stonebrick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:desert_stone",
+        "default:desert_stone",
+        null
+      ],
+      [
+        "default:desert_stone",
+        "default:desert_stone",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:diamond",
+    "resultado": "default:diamond",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:diamondblock",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:diamondblock",
+    "resultado": "default:diamondblock",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:diamond",
+        "default:diamond",
+        "default:diamond"
+      ],
+      [
+        "default:diamond",
+        "default:diamond",
+        "default:diamond"
+      ],
+      [
+        "default:diamond",
+        "default:diamond",
+        "default:diamond"
+      ]
+    ]
+  },
+  {
+    "id": "default:emergent_jungle_sapling",
+    "resultado": "default:emergent_jungle_sapling",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:junglesapling",
+        "default:junglesapling",
+        "default:junglesapling"
+      ],
+      [
+        "default:junglesapling",
+        "default:junglesapling",
+        "default:junglesapling"
+      ],
+      [
+        "default:junglesapling",
+        "default:junglesapling",
+        "default:junglesapling"
+      ]
+    ]
+  },
+  {
+    "id": "default:gold_ingot",
+    "resultado": "default:gold_ingot",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:goldblock",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:goldblock",
+    "resultado": "default:goldblock",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:gold_ingot",
+        "default:gold_ingot",
+        "default:gold_ingot"
+      ],
+      [
+        "default:gold_ingot",
+        "default:gold_ingot",
+        "default:gold_ingot"
+      ],
+      [
+        "default:gold_ingot",
+        "default:gold_ingot",
+        "default:gold_ingot"
+      ]
+    ]
+  },
+  {
+    "id": "default:junglewood",
+    "resultado": "default:junglewood",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:jungletree",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:ladder_steel",
+    "resultado": "default:ladder_steel",
+    "quantidade": 15,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steel_ingot",
+        null,
+        "default:steel_ingot"
+      ],
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        "default:steel_ingot"
+      ],
+      [
+        "default:steel_ingot",
+        null,
+        "default:steel_ingot"
+      ]
+    ]
+  },
+  {
+    "id": "default:ladder_wood",
+    "resultado": "default:ladder_wood",
+    "quantidade": 5,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:stick",
+        null,
+        "group:stick"
+      ],
+      [
+        "group:stick",
+        "group:stick",
+        "group:stick"
+      ],
+      [
+        "group:stick",
+        null,
+        "group:stick"
+      ]
+    ]
+  },
+  {
+    "id": "default:large_cactus_seedling",
+    "resultado": "default:large_cactus_seedling",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "default:cactus",
+        null
+      ],
+      [
+        "default:cactus",
+        "default:cactus",
+        "default:cactus"
+      ],
+      [
+        null,
+        "default:cactus",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:mese",
+    "resultado": "default:mese",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:mese_crystal",
+        "default:mese_crystal",
+        "default:mese_crystal"
+      ],
+      [
+        "default:mese_crystal",
+        "default:mese_crystal",
+        "default:mese_crystal"
+      ],
+      [
+        "default:mese_crystal",
+        "default:mese_crystal",
+        "default:mese_crystal"
+      ]
+    ]
+  },
+  {
+    "id": "default:mese_crystal",
+    "resultado": "default:mese_crystal",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment"
+      ],
+      [
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment"
+      ],
+      [
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment",
+        "default:mese_crystal_fragment"
+      ]
+    ]
+  },
+  {
+    "id": "default:mese_crystal",
+    "resultado": "default:mese_crystal",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:mese",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:mese_crystal_fragment",
+    "resultado": "default:mese_crystal_fragment",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:mese_crystal",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:meselamp",
+    "resultado": "default:meselamp",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:glass",
+        null,
+        null
+      ],
+      [
+        "default:mese_crystal",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:obsidian",
+    "resultado": "default:obsidian",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:obsidian_shard",
+        "default:obsidian_shard",
+        "default:obsidian_shard"
+      ],
+      [
+        "default:obsidian_shard",
+        "default:obsidian_shard",
+        "default:obsidian_shard"
+      ],
+      [
+        "default:obsidian_shard",
+        "default:obsidian_shard",
+        "default:obsidian_shard"
+      ]
+    ]
+  },
+  {
+    "id": "default:obsidian_block",
+    "resultado": "default:obsidian_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:obsidian",
+        "default:obsidian",
+        "default:obsidian"
+      ],
+      [
+        "default:obsidian",
+        "default:obsidian",
+        "default:obsidian"
+      ],
+      [
+        "default:obsidian",
+        "default:obsidian",
+        "default:obsidian"
+      ]
+    ]
+  },
+  {
+    "id": "default:obsidian_shard",
+    "resultado": "default:obsidian_shard",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:obsidian",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:obsidianbrick",
+    "resultado": "default:obsidianbrick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:obsidian",
+        "default:obsidian",
+        null
+      ],
+      [
+        "default:obsidian",
+        "default:obsidian",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:paper",
+    "resultado": "default:paper",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:papyrus",
+        "default:papyrus",
+        "default:papyrus"
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:pine_wood",
+    "resultado": "default:pine_wood",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:pine_tree",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:pine_wood",
+    "resultado": "default:pine_wood",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:pine_bush_stem",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:sand",
+    "resultado": "default:sand",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:sandstone",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:sandstone",
+    "resultado": "default:sandstone",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:sand",
+        "default:sand",
+        null
+      ],
+      [
+        "default:sand",
+        "default:sand",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:sandstone_block",
+    "resultado": "default:sandstone_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:sandstone",
+        "default:sandstone",
+        "default:sandstone"
+      ],
+      [
+        "default:sandstone",
+        "default:sandstone",
+        "default:sandstone"
+      ],
+      [
+        "default:sandstone",
+        "default:sandstone",
+        "default:sandstone"
+      ]
+    ]
+  },
+  {
+    "id": "default:sandstonebrick",
+    "resultado": "default:sandstonebrick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:sandstone",
+        "default:sandstone",
+        null
+      ],
+      [
+        "default:sandstone",
+        "default:sandstone",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:silver_sand",
+    "resultado": "default:silver_sand",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:silver_sandstone",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:silver_sandstone",
+    "resultado": "default:silver_sandstone",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:silver_sand",
+        "default:silver_sand",
+        null
+      ],
+      [
+        "default:silver_sand",
+        "default:silver_sand",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:silver_sandstone_block",
+    "resultado": "default:silver_sandstone_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:silver_sandstone",
+        "default:silver_sandstone",
+        "default:silver_sandstone"
+      ],
+      [
+        "default:silver_sandstone",
+        "default:silver_sandstone",
+        "default:silver_sandstone"
+      ],
+      [
+        "default:silver_sandstone",
+        "default:silver_sandstone",
+        "default:silver_sandstone"
+      ]
+    ]
+  },
+  {
+    "id": "default:silver_sandstone_brick",
+    "resultado": "default:silver_sandstone_brick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:silver_sandstone",
+        "default:silver_sandstone",
+        null
+      ],
+      [
+        "default:silver_sandstone",
+        "default:silver_sandstone",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:snow",
+    "resultado": "default:snow",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:snowblock",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:snowblock",
+    "resultado": "default:snowblock",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:snow",
+        "default:snow",
+        "default:snow"
+      ],
+      [
+        "default:snow",
+        "default:snow",
+        "default:snow"
+      ],
+      [
+        "default:snow",
+        "default:snow",
+        "default:snow"
+      ]
+    ]
+  },
+  {
+    "id": "default:steel_ingot",
+    "resultado": "default:steel_ingot",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steelblock",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:steelblock",
+    "resultado": "default:steelblock",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        "default:steel_ingot"
+      ],
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        "default:steel_ingot"
+      ],
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        "default:steel_ingot"
+      ]
+    ]
+  },
+  {
+    "id": "default:stick",
+    "resultado": "default:stick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:stick",
+    "resultado": "default:stick",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "group:planta",
+        null
+      ],
+      [
+        null,
+        "group:planta",
+        null
+      ],
+      [
+        null,
+        "group:planta",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:stone_block",
+    "resultado": "default:stone_block",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stone",
+        "default:stone",
+        "default:stone"
+      ],
+      [
+        "default:stone",
+        "default:stone",
+        "default:stone"
+      ],
+      [
+        "default:stone",
+        "default:stone",
+        "default:stone"
+      ]
+    ]
+  },
+  {
+    "id": "default:stonebrick",
+    "resultado": "default:stonebrick",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stone",
+        "default:stone",
+        null
+      ],
+      [
+        "default:stone",
+        "default:stone",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:torch",
+    "resultado": "default:torch",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:coal_lump",
+        null,
+        null
+      ],
+      [
+        "default:stick",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:torch",
+    "resultado": "default:torch",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:pedra_syggncod",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:pano_rasgado",
+        null,
+        null
+      ],
+      [
+        "default:stick",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:wood",
+    "resultado": "default:wood",
+    "quantidade": 4,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:tree",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "default:wood",
+    "resultado": "default:wood",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:bush_stem",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "doors:trapdoor",
+    "resultado": "doors:trapdoor",
+    "quantidade": 2,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "doors:trapdoor_steel",
+    "resultado": "doors:trapdoor_steel",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        null
+      ],
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "stairs:slab_",
+    "resultado": "stairs:slab_",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "stairs:stair_",
+    "resultado": "stairs:stair_",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "stairs:stair_inner_",
+    "resultado": "stairs:stair_inner_",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "stairs:stair_outer_",
+    "resultado": "stairs:stair_outer_",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_efeitos:antialergico",
+    "resultado": "syggncod_efeitos:antialergico",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_sementes:flor_sanavita",
+        null
+      ],
+      [
+        "syggncod_sementes:flor_sanavita",
+        "syggncod_itens:frasco_alcool",
+        "syggncod_sementes:flor_sanavita"
+      ],
+      [
+        null,
+        "syggncod_sementes:flor_sanavita",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_efeitos:antibiotico",
+    "resultado": "syggncod_efeitos:antibiotico",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_sementes:raiz_sanavita",
+        null
+      ],
+      [
+        "syggncod_sementes:raiz_sanavita",
+        "syggncod_itens:frasco_alcool",
+        "syggncod_sementes:raiz_sanavita"
+      ],
+      [
+        null,
+        "syggncod_sementes:raiz_sanavita",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_efeitos:desintoxicante",
+    "resultado": "syggncod_efeitos:desintoxicante",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_sementes:folha_sanavita",
+        null
+      ],
+      [
+        "syggncod_sementes:folha_sanavita",
+        "syggncod_itens:frasco_alcool",
+        "syggncod_sementes:folha_sanavita"
+      ],
+      [
+        null,
+        "syggncod_sementes:folha_sanavita",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_efeitos:vitamina",
+    "resultado": "syggncod_efeitos:vitamina",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_sementes:fruto_sanavita",
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_sanavita",
+        "syggncod_itens:frasco_alcool",
+        "syggncod_sementes:fruto_sanavita"
+      ],
+      [
+        null,
+        "syggncod_sementes:fruto_sanavita",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:bancada_energia",
+    "resultado": "syggncod_ferramenta:bancada_energia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stone",
+        "default:stone",
+        "default:stone"
+      ],
+      [
+        "default:stone",
+        "syggncod_itens:syggncod_saturada",
+        "default:stone"
+      ],
+      [
+        "group:tree",
+        "default:stone",
+        "group:tree"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:cabeca_ferramenta",
+    "resultado": "syggncod_ferramenta:cabeca_ferramenta",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stick",
+        "syggncod_itens:reagente_natural",
+        "default:stick"
+      ],
+      [
+        "syggncod_itens:syggncod_refinada",
+        "syggncod_itens:syggncod_refinada",
+        "syggncod_itens:syggncod_refinada"
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:cabo_ferramenta",
+    "resultado": "syggncod_ferramenta:cabo_ferramenta",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stick",
+        null,
+        "default:stick"
+      ],
+      [
+        "default:stick",
+        "syggncod_itens:linha",
+        "default:stick"
+      ],
+      [
+        "default:stick",
+        null,
+        "default:stick"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:energia_avancada",
+    "resultado": "syggncod_ferramenta:energia_avancada",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "group:pedaco_minerio",
+        null
+      ],
+      [
+        "group:pedaco_minerio",
+        "syggncod_itens:syggncod_saturada",
+        "group:pedaco_minerio"
+      ],
+      [
+        null,
+        "group:pedaco_minerio",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_1",
+    "resultado": "syggncod_ferramenta:ferramenta_1",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_ferramenta:cabeca_ferramenta",
+        null,
+        null
+      ],
+      [
+        "syggncod_ferramenta:cabo_ferramenta",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:tecido",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_2",
+    "resultado": "syggncod_ferramenta:ferramenta_2",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:reagente_rochoso",
+        null
+      ],
+      [
+        "syggncod_itens:reagente_rochoso",
+        "syggncod_ferramenta:ferramenta_1",
+        "syggncod_itens:reagente_rochoso"
+      ],
+      [
+        null,
+        "syggncod_itens:reagente_rochoso",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_ferramenta:ferramenta_3",
+    "resultado": "syggncod_ferramenta:ferramenta_3",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:reagente_runico",
+        null
+      ],
+      [
+        "syggncod_itens:reagente_runico",
+        "syggncod_ferramenta:ferramenta_2",
+        "syggncod_itens:reagente_runico"
+      ],
+      [
+        null,
+        "syggncod_itens:reagente_runico",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_fornalha:fornalha",
+    "resultado": "syggncod_fornalha:fornalha",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod"
+      ],
+      [
+        "syggncod_itens:pedra_syggncod",
+        null,
+        "syggncod_itens:pedra_syggncod"
+      ],
+      [
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:coletor_sygglings",
+    "resultado": "syggncod_insetos_sygglings:coletor_sygglings",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:glass",
+        null,
+        null
+      ],
+      [
+        "default:glass",
+        null,
+        null
+      ],
+      [
+        "syggncod_insetos_sygglings:racao_basica",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:colmeia",
+    "resultado": "syggncod_insetos_sygglings:colmeia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:syggncod_saturada_liquida"
+      ],
+      [
+        "group:terra",
+        "group:terra",
+        "group:terra"
+      ],
+      [
+        "syggncod_sementes:adubo",
+        "syggncod_sementes:adubo",
+        "syggncod_sementes:adubo"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:estacao_reproducao",
+    "resultado": "syggncod_insetos_sygglings:estacao_reproducao",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:pedaco_ferro"
+      ],
+      [
+        "syggncod_itens:pedaco_ferro",
+        "default:glass",
+        "syggncod_itens:pedaco_ferro"
+      ],
+      [
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:tecido",
+        "syggncod_itens:pedaco_ferro"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:incubadora",
+    "resultado": "syggncod_insetos_sygglings:incubadora",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:pedaco_ferro"
+      ],
+      [
+        "syggncod_itens:pedaco_ferro",
+        "default:glass",
+        "syggncod_itens:pedaco_ferro"
+      ],
+      [
+        "syggncod_itens:tecido",
+        "syggncod_itens:pedaco_ferro",
+        "syggncod_itens:tecido"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_insetos_sygglings:racao_basica",
+    "resultado": "syggncod_insetos_sygglings:racao_basica",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:frutos",
+        "group:frutos",
+        "group:frutos"
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:po_syggncod"
+      ],
+      [
+        "syggncod_itens:resina_toxica",
+        "syggncod_itens:resina_toxica",
+        "syggncod_itens:resina_toxica"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:cubo_gelo",
+    "resultado": "syggncod_itens:cubo_gelo",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:ice",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:fragmento_agua",
+    "resultado": "syggncod_itens:fragmento_agua",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:cristal_agua_planta",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:fragmento_ar",
+    "resultado": "syggncod_itens:fragmento_ar",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:cristal_ar_planta",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:fragmento_fogo",
+    "resultado": "syggncod_itens:fragmento_fogo",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:cristal_fogo_planta",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:fragmento_terra",
+    "resultado": "syggncod_itens:fragmento_terra",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:cristal_terra_planta",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:frasco_vazio",
+    "resultado": "syggncod_itens:frasco_vazio",
+    "quantidade": 3,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:glass",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:linha",
+    "resultado": "syggncod_itens:linha",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:pano_rasgado",
+        null
+      ],
+      [
+        null,
+        "syggncod_itens:pano_rasgado",
+        null
+      ],
+      [
+        null,
+        "syggncod_itens:pano_rasgado",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:linha",
+    "resultado": "syggncod_itens:linha",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao"
+      ],
+      [
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao"
+      ],
+      [
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao",
+        "syggncod_itens:algodao"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_carvao",
+    "resultado": "syggncod_itens:pedaco_carvao",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:coal_lump",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_diamante",
+    "resultado": "syggncod_itens:pedaco_diamante",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:diamond",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_ferro",
+    "resultado": "syggncod_itens:pedaco_ferro",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steel_ingot",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:pedaco_ouro",
+    "resultado": "syggncod_itens:pedaco_ouro",
+    "quantidade": 9,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:gold_ingot",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:po_dente",
+    "resultado": "syggncod_itens:po_dente",
+    "quantidade": 2,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:dente",
+        "syggncod_itens:dente",
+        "syggncod_itens:dente"
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:po_syggncod",
+    "resultado": "syggncod_itens:po_syggncod",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:pedra_syggncod"
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:reagente_natural",
+    "resultado": "syggncod_itens:reagente_natural",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "group:planta",
+        null
+      ],
+      [
+        null,
+        "syggncod_itens:po_syggncod",
+        null
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:syggncod_catalizada_liquida",
+    "resultado": "syggncod_itens:syggncod_catalizada_liquida",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:po_syggncod",
+        null
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:syggncod_catalizada",
+        "syggncod_itens:po_syggncod"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:syggncod_estabilizada_liquida",
+    "resultado": "syggncod_itens:syggncod_estabilizada_liquida",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:po_syggncod",
+        null
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:syggncod_estabilizada",
+        "syggncod_itens:po_syggncod"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:syggncod_refinada_liquida",
+    "resultado": "syggncod_itens:syggncod_refinada_liquida",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:po_syggncod",
+        null
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:syggncod_refinada",
+        "syggncod_itens:po_syggncod"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:syggncod_saturada_liquida",
+    "resultado": "syggncod_itens:syggncod_saturada_liquida",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:po_syggncod",
+        null
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        "syggncod_itens:syggncod_saturada",
+        "syggncod_itens:po_syggncod"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:tecido",
+    "resultado": "syggncod_itens:tecido",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:linha",
+        "syggncod_itens:linha",
+        "syggncod_itens:linha"
+      ],
+      [
+        "syggncod_itens:linha",
+        "syggncod_itens:linha",
+        "syggncod_itens:linha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_itens:tripe_acampamento",
+    "resultado": "syggncod_itens:tripe_acampamento",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "default:stick",
+        null
+      ],
+      [
+        "default:stick",
+        "syggncod_itens:tecido",
+        "default:stick"
+      ],
+      [
+        "default:stick",
+        "syggncod_itens:tecido",
+        "default:stick"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:bancada_insignia",
+    "resultado": "syggncod_mascara:bancada_insignia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:obsidian",
+        "default:steel_ingot",
+        "default:obsidian"
+      ],
+      [
+        "default:steel_ingot",
+        "default:diamond",
+        "default:steel_ingot"
+      ],
+      [
+        "default:obsidian",
+        "default:steel_ingot",
+        "default:obsidian"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:nucleo_biomolecular",
+    "resultado": "syggncod_mascara:nucleo_biomolecular",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "",
+        "syggncod_mascara:gel_sinaptico",
+        ""
+      ],
+      [
+        "syggncod_mascara:gel_sinaptico",
+        "syggncod_itens:syggncod_catalizada_liquida",
+        "syggncod_mascara:gel_sinaptico"
+      ],
+      [
+        "",
+        "syggncod_mascara:gel_sinaptico",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:bancada_mascara",
+    "resultado": "syggncod_mascara:bancada_mascara",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:wood",
+        "default:wood",
+        "default:wood"
+      ],
+      [
+        "default:wood",
+        "default:steel_ingot",
+        "default:wood"
+      ],
+      [
+        "default:wood",
+        "default:wood",
+        "default:wood"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:kit_reparo",
+    "resultado": "syggncod_mascara:kit_reparo",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:steel_ingot",
+        "default:steel_ingot",
+        "default:steel_ingot"
+      ],
+      [
+        "default:stick",
+        "default:stick",
+        "default:stick"
+      ],
+      [
+        null,
+        "syggncod_itens:tecido",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:mascara_base",
+    "resultado": "syggncod_mascara:mascara_base",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_mascara:material_sygg_msk_1",
+        "syggncod_mascara:material_sygg_msk_2",
+        "syggncod_mascara:material_sygg_msk_3"
+      ],
+      [
+        null,
+        "syggncod_mascara:molde_mascara",
+        null
+      ],
+      [
+        "syggncod_mascara:material_sygg_msk_4",
+        "syggncod_mascara:material_sygg_msk_5",
+        "syggncod_mascara:material_sygg_msk_6"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:molde_mascara",
+    "resultado": "syggncod_mascara:molde_mascara",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral"
+      ],
+      [
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral"
+      ],
+      [
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral",
+        "syggncod_mascara:madeira_ancestral"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mascara:perfurador",
+    "resultado": "syggncod_mascara:perfurador",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:gold_ingot",
+        null,
+        null
+      ],
+      [
+        "default:gold_ingot",
+        null,
+        null
+      ],
+      [
+        "default:gold_ingot",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mob:massa_indestrutivel",
+    "resultado": "syggncod_mob:massa_indestrutivel",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:sand",
+        "group:pedaco_minerio",
+        "group:sand"
+      ],
+      [
+        "group:pedaco_minerio",
+        "syggncod_itens:po_syggncod",
+        "group:pedaco_minerio"
+      ],
+      [
+        "group:sand",
+        "group:pedaco_minerio",
+        "group:sand"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_mob:massa_indestrutivel",
+    "resultado": "syggncod_mob:massa_indestrutivel",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:terra",
+        "group:pedaco_minerio",
+        "group:terra"
+      ],
+      [
+        "group:pedaco_minerio",
+        "syggncod_itens:po_syggncod",
+        "group:pedaco_minerio"
+      ],
+      [
+        "group:terra",
+        "group:pedaco_minerio",
+        "group:terra"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_npc:expositor",
+    "resultado": "syggncod_npc:expositor",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "default:stick",
+        "default:stick",
+        "default:stick"
+      ],
+      [
+        "default:glass",
+        "default:glass",
+        "default:glass"
+      ],
+      [
+        "default:stick",
+        "default:stick",
+        "default:stick"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_npc:soro_regenerativo",
+    "resultado": "syggncod_npc:soro_regenerativo",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:broto_sanavita",
+        "syggncod_sementes:caule_sanavita",
+        "syggncod_sementes:broto_sanavita"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_alcool",
+        null
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:adubo",
+    "resultado": "syggncod_sementes:adubo",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_itens:po_dente",
+        null,
+        null
+      ],
+      [
+        "group:frutos",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:po_syggncod",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bloco_solo_adubado",
+    "resultado": "syggncod_sementes:bloco_solo_adubado",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        "syggncod_sementes:adubo",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "syggncod_sementes:adubo",
+        "group:wood"
+      ],
+      [
+        "group:wood",
+        "group:wood",
+        "group:wood"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_feroudia",
+    "resultado": "syggncod_sementes:bolo_feroudia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:fruto_feroudia",
+        "syggncod_sementes:fruto_feroudia",
+        "syggncod_sementes:fruto_feroudia"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_luminerva",
+    "resultado": "syggncod_sementes:bolo_luminerva",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:fruto_luminerva",
+        "syggncod_sementes:fruto_luminerva",
+        "syggncod_sementes:fruto_luminerva"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_noxflora",
+    "resultado": "syggncod_sementes:bolo_noxflora",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:fruto_noxflora",
+        "syggncod_sementes:fruto_noxflora",
+        "syggncod_sementes:fruto_noxflora"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_sanavita",
+    "resultado": "syggncod_sementes:bolo_sanavita",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:fruto_sanavita",
+        "syggncod_sementes:fruto_sanavita",
+        "syggncod_sementes:fruto_sanavita"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:bolo_verdalma",
+    "resultado": "syggncod_sementes:bolo_verdalma",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:fruto_verdalma",
+        "syggncod_sementes:fruto_verdalma",
+        "syggncod_sementes:fruto_verdalma"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:farinha",
+    "resultado": "syggncod_sementes:farinha",
+    "quantidade": 3,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:raiz",
+        "group:raiz",
+        "group:raiz"
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:fogao_refino",
+    "resultado": "syggncod_sementes:fogao_refino",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:wood",
+        "default:clay",
+        "group:wood"
+      ],
+      [
+        "default:clay",
+        "default:coal_lump",
+        "default:clay"
+      ],
+      [
+        "group:wood",
+        "default:clay",
+        "group:wood"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_feroudia",
+    "resultado": "syggncod_sementes:geleia_feroudia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_feroudia",
+        null,
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_feroudia",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_vazio",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_luminerva",
+    "resultado": "syggncod_sementes:geleia_luminerva",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_luminerva",
+        null,
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_luminerva",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_vazio",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_noxflora",
+    "resultado": "syggncod_sementes:geleia_noxflora",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_noxflora",
+        null,
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_noxflora",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_vazio",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_sanavita",
+    "resultado": "syggncod_sementes:geleia_sanavita",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_sanavita",
+        null,
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_sanavita",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_vazio",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:geleia_verdalma",
+    "resultado": "syggncod_sementes:geleia_verdalma",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_verdalma",
+        null,
+        null
+      ],
+      [
+        "syggncod_sementes:fruto_verdalma",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_vazio",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:salada_frutas",
+    "resultado": "syggncod_sementes:salada_frutas",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "group:frutos",
+        "group:frutos",
+        "group:frutos"
+      ],
+      [
+        "group:frutos",
+        "group:frutos",
+        "group:frutos"
+      ],
+      [
+        null,
+        "syggncod_itens:frasco_agua",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_feroudia",
+    "resultado": "syggncod_sementes:suco_feroudia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_feroudia",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:cubo_gelo",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_agua",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_luminerva",
+    "resultado": "syggncod_sementes:suco_luminerva",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_luminerva",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:cubo_gelo",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_agua",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_noxflora",
+    "resultado": "syggncod_sementes:suco_noxflora",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_noxflora",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:cubo_gelo",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_agua",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_sanavita",
+    "resultado": "syggncod_sementes:suco_sanavita",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_sanavita",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:cubo_gelo",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_agua",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:suco_verdalma",
+    "resultado": "syggncod_sementes:suco_verdalma",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:fruto_verdalma",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:cubo_gelo",
+        null,
+        null
+      ],
+      [
+        "syggncod_itens:frasco_agua",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_feroudia",
+    "resultado": "syggncod_sementes:torta_feroudia",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:geleia_feroudia",
+        "syggncod_sementes:geleia_feroudia",
+        "syggncod_sementes:geleia_feroudia"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_luminerva",
+    "resultado": "syggncod_sementes:torta_luminerva",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:geleia_luminerva",
+        "syggncod_sementes:geleia_luminerva",
+        "syggncod_sementes:geleia_luminerva"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_noxflora",
+    "resultado": "syggncod_sementes:torta_noxflora",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:geleia_noxflora",
+        "syggncod_sementes:geleia_noxflora",
+        "syggncod_sementes:geleia_noxflora"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_sanavita",
+    "resultado": "syggncod_sementes:torta_sanavita",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:geleia_sanavita",
+        "syggncod_sementes:geleia_sanavita",
+        "syggncod_sementes:geleia_sanavita"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_sementes:torta_verdalma",
+    "resultado": "syggncod_sementes:torta_verdalma",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ],
+      [
+        "syggncod_sementes:geleia_verdalma",
+        "syggncod_sementes:geleia_verdalma",
+        "syggncod_sementes:geleia_verdalma"
+      ],
+      [
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha",
+        "syggncod_sementes:farinha"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_terrenos:olho_guardiao",
+    "resultado": "syggncod_terrenos:olho_guardiao",
+    "quantidade": 1,
+    "tipo": "normal",
+    "grade": [
+      [
+        null,
+        "syggncod_itens:reagente_natural",
+        null
+      ],
+      [
+        "syggncod_itens:reagente_natural",
+        "syggncod_itens:pedra_syggncod",
+        "syggncod_itens:reagente_natural"
+      ],
+      [
+        null,
+        "syggncod_itens:reagente_natural",
+        null
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_arma:faca_madeira",
+    "resultado": "syggncod_arma:faca_madeira",
+    "quantidade": 1,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "default:stick",
+        ""
+      ],
+      [
+        "syggncod_itens:reagente_natural",
+        "default:stick",
+        "syggncod_itens:reagente_natural"
+      ],
+      [
+        "default:stick",
+        "default:stick",
+        "default:stick"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_arma:faca_militar",
+    "resultado": "syggncod_arma:faca_militar",
+    "quantidade": 1,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "default:obsidian_shard",
+        ""
+      ],
+      [
+        "syggncod_itens:reagente_natural",
+        "default:obsidian_shard",
+        "syggncod_itens:reagente_natural"
+      ],
+      [
+        "default:obsidian_shard",
+        "default:diamond",
+        "default:obsidian_shard"
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv1",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_descarga_nv1",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_refinada_liquida",
+        "syggncod_itens:fragmento_ar"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv2",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_descarga_nv2",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_carvao",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_estabilizada_liquida",
+        "syggncod_itens:fragmento_ar"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv3",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_descarga_nv3",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ferro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_catalizada_liquida",
+        "syggncod_itens:fragmento_ar"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_descarga_nv4",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_descarga_nv4",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ouro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:fragmento_ar"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv1",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_nevasca_nv1",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_refinada_liquida",
+        "syggncod_itens:fragmento_agua"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv2",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_nevasca_nv2",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_carvao",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_estabilizada_liquida",
+        "syggncod_itens:fragmento_agua"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv3",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_nevasca_nv3",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ferro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_catalizada_liquida",
+        "syggncod_itens:fragmento_agua"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_nevasca_nv4",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_nevasca_nv4",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ouro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_ar",
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:fragmento_agua"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv1",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_tremor_nv1",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_terra",
+        "syggncod_itens:syggncod_refinada_liquida",
+        "syggncod_itens:fragmento_terra"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv2",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_tremor_nv2",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_carvao",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_terra",
+        "syggncod_itens:syggncod_estabilizada_liquida",
+        "syggncod_itens:fragmento_terra"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv3",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_tremor_nv3",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ferro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_terra",
+        "syggncod_itens:syggncod_catalizada_liquida",
+        "syggncod_itens:fragmento_terra"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_tremor_nv4",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_tremor_nv4",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ouro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_terra",
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:fragmento_terra"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv1",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_fogo_nv1",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_fogo",
+        "syggncod_itens:syggncod_refinada_liquida",
+        "syggncod_itens:fragmento_fogo"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv2",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_fogo_nv2",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_carvao",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_fogo",
+        "syggncod_itens:syggncod_estabilizada_liquida",
+        "syggncod_itens:fragmento_fogo"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv3",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_fogo_nv3",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ferro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_fogo",
+        "syggncod_itens:syggncod_catalizada_liquida",
+        "syggncod_itens:fragmento_fogo"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "id": "syggncod_dano:frasco_quimico_elemental_fogo_nv4",
+    "resultado": "syggncod_dano:frasco_quimico_elemental_fogo_nv4",
+    "quantidade": 3,
+    "tipo": "arma",
+    "grade": [
+      [
+        "",
+        "syggncod_itens:pedaco_ouro",
+        ""
+      ],
+      [
+        "syggncod_itens:fragmento_fogo",
+        "syggncod_itens:syggncod_saturada_liquida",
+        "syggncod_itens:fragmento_fogo"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  }
+]

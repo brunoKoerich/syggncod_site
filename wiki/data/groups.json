@@ -1,0 +1,65 @@
+[
+  {
+    "id": "wood",
+    "nome": "Grupo Madeira",
+    "descricao": "Materiais derivados de madeira.",
+    "imagem": "🌲",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "tree",
+    "nome": "Grupo Tronco",
+    "descricao": "Materiais derivados tronco de árvore.",
+    "imagem": "🪵",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "pedaco_minerio",
+    "nome": "Grupo Minerais",
+    "descricao": "Pepitas de diamante, ouro, ferro ou carvão",
+    "imagem": "⛏️",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "terra",
+    "nome": "Grupo Terra",
+    "descricao": "Blocos que contenham terra",
+    "imagem": "⛰️",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "frutos",
+    "nome": "Grupo Frutos",
+    "descricao": "Frutas fornecidas por plantas e árvores",
+    "imagem": "🍎",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "planta",
+    "nome": "Grupo Plantas",
+    "descricao": "Recursos obtidos de vegetação e agricultura.",
+    "imagem": "🌱",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "raiz",
+    "nome": "Grupo Raiz",
+    "descricao": "Raizes de plantas genéticas",
+    "imagem": "🍠",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "sand",
+    "nome": "Grupo Areia",
+    "descricao": "Blocos de areia",
+    "imagem": "🏜️",
+    "categoria": "Grupo"
+  },
+  {
+    "id": "comida",
+    "nome": "Grupo Comidas",
+    "descricao": "Itens utilizados como alimento.",
+    "imagem": "🍖",
+    "categoria": "Grupo"
+  }
+]

@@ -1,0 +1,165 @@
+ [
+  {
+    "id": "bandido",
+    "nome": "Bandido",
+    "descricao": "Humano que passou pelo portal, chegou ao planeta Sygg e se tornou um criminoso.",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:frasco_vazio", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 5 },
+      { "item": "default:sand", "quantidade_min": 1, "chance": 1 }
+    ]
+  },
+  {
+    "id": "arremessador",
+    "nome": "Arremessador",
+    "descricao": "Pessoa comum que anda por Sygg passivamente. Se atacado reage lançando frascos quimicos",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:frasco_vazio", "quantidade_min": 1, "chance": 50 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_dano:frasco_quimico_elemental_descarga_nv1", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_dano:frasco_quimico_elemental_nevasca_nv1", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_dano:frasco_quimico_elemental_tremor_nv1", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_dano:frasco_quimico_elemental_fogo_nv1", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 15 }
+    ]
+  },
+  {
+    "id": "sucata",
+    "nome": "Robô De Sucata",
+    "descricao": "Robô da Diretiva feito de sucata e caça alvos",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 }
+    ]
+  },
+  {
+    "id": "soldado",
+    "nome": "Soldado",
+    "descricao": "Soldado da Diretiva para caçar pessoas que não seguem as leis decretadas por eles",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 15 }
+    ]
+  },
+  {
+    "id": "destruidor_blocos",
+    "nome": "Destruidor De Blocos",
+    "descricao": "Militar da Diretiva designado a destruir blocos e pessoas não aceitos pela organização.",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "default:stone", "quantidade_min": 1, "chance": 10 },
+      { "item": "default:sand", "quantidade_min": 1, "chance": 10 },
+      { "item": "default:dirt", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 5 },
+      { "item": "syggncod_ferramenta:cabeca_ferramenta", "quantidade_min": 1, "chance": 0.005 },
+      { "item": "syggncod_ferramenta:cabo_ferramenta", "quantidade_min": 1, "chance": 0.005 }
+    ]
+  },
+  {
+    "id": "minerador",
+    "nome": "Minerador",
+    "descricao": "Militar da Diretiva equipado com picareta e destroi blocos a sua frente",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "default:stone", "quantidade_min": 1, "chance": 10 },
+      { "item": "default:sand", "quantidade_min": 1, "chance": 10 },
+      { "item": "default:dirt", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 5 },
+      { "item": "syggncod_ferramenta:cabeca_ferramenta", "quantidade_min": 1, "chance": 0.005 },
+      { "item": "syggncod_ferramenta:cabo_ferramenta", "quantidade_min": 1, "chance": 0.005 }
+    ]
+  },
+  {
+    "id": "escalador",
+    "nome": "Escalador",
+    "descricao": "Militar da Diretiva que sabe escalar",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 15 }
+    ]
+  },
+  {
+    "id": "perseguidor",
+    "nome": "Perseguidor",
+    "descricao": "Militar da Diretiva que persegue seu alvo incessantemente",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 20 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 15 }
+    ]
+  },
+  {
+    "id": "sinalizador",
+    "nome": "Sinalizador",
+    "descricao": "Militar da Diretiva que coloca um bloco sonoro que chama reforços",
+    "imagem": "👺",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1, "chance": 90 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:frasco_vazio", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1, "chance": 5 },
+      { "item": "default:sand", "quantidade_min": 1, "chance": 1 },
+      { "item": "default:stone", "quantidade_min": 1, "chance": 1 }
+    ]
+  },
+  {
+    "id": "comandante",
+    "nome": "Comandante",
+    "descricao": "Comandate da Diretiva que chama aliados para lhe ajudar",
+    "imagem": "💀",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 5,"chance": 99 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": 1,"chance": 50 },
+      { "item": "syggncod_mob:chave_militar", "quantidade_min": 1,"chance": 30 },
+      { "item": "syggncod_itens:dente", "quantidade_min": 1,"chance": 20 }
+    ]
+  },
+  {
+    "id": "boss",
+    "nome": "Boss",
+    "descricao": "Robô criado pela Diretiva para caçar pessoas que não seguem as leis decretadas por eles",
+    "imagem": "💀",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": 1,"chance": 99 },
+      { "item": "syggncod_mascara:insignia", "quantidade_min": 1, "chance": 50 },
+      { "item": "syggncod_mascara:madeira_ancestral", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_sementes", "quantidade_min": 1, "chance": 10 },
+      { "item": "syggncod_mascara:material_sygg_msk_1", "quantidade_min": 1, "chance": 1 },
+      { "item": "syggncod_mascara:material_sygg_msk_2", "quantidade_min": 1, "chance": 1 },
+      { "item": "syggncod_mascara:material_sygg_msk_3", "quantidade_min": 1, "chance": 1 },
+      { "item": "syggncod_mascara:material_sygg_msk_4", "quantidade_min": 1, "chance": 1 },
+      { "item": "syggncod_mascara:material_sygg_msk_5", "quantidade_min": 1, "chance": 1 },
+      { "item": "syggncod_mascara:material_sygg_msk_6", "quantidade_min": 1, "chance": 1 }
+    ]
+  },
+  {
+    "id": "bau_militar",
+    "nome": "Baú Militar",
+    "descricao": "Baú que pode ser encontrado no mundo",
+    "imagem": "▧",
+    "drops": [
+      { "item": "syggncod_itens:pedra_syggncod", "quantidade_min": "1 ~ 99", "chance": 90 },
+      { "item": "syggncod_itens:frasco_vazio", "quantidade_min": "1 ~ 5", "chance": 80 },
+      { "item": "syggncod_itens:pano_rasgado", "quantidade_min": "1 ~ 9", "chance": 70 },
+      { "item": "syggncod_itens:po_dente", "quantidade_min": "1 ~ 3", "chance": 50 },
+      { "item": "syggncod_itens:caule_oleo", "quantidade_min": "1 ~ 10", "chance": 50 },
+      { "item": "syggncod_itens:syggncod_refinada", "quantidade_min": "1 ~ 5", "chance": 10 },
+      { "item": "syggncod_itens:syggncod_estabilizada", "quantidade_min": "1 ~ 4", "chance": 10 },
+      { "item": "syggncod_itens:syggncod_catalizada", "quantidade_min": "1 ~ 3", "chance": 10 },
+      { "item": "syggncod_itens:syggncod_saturada", "quantidade_min": "1 ~ 2", "chance": 10 },
+      { "item": "syggncod_mascara:madeira_ancestral", "quantidade_min": 1, "chance": 10 }
+    ]
+  }
+]
