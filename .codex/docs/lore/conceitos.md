@@ -38,11 +38,20 @@
 - **CONFIRMADO — C3:** ao consumir a energia, o anel fica vazio; a estrutura pode ser reutilizada.
 - **INTERPRETADO:** o ÆON é simultaneamente moeda, reserva energética e símbolo político da circulação contra a concentração.
 
+
 ## Olho do Guardião
 
 - **CONFIRMADO — C4:** dispositivo criado por Protocolsensus e VolthorBESS para registrar propriedades e atividade territorial.
+- **CONFIRMADO — C4:** protocolo público, descentralizado e de acesso comum, voltado à transparência e preservação das informações territoriais.
 - **CONFIRMADO — C4:** usa assinaturas energéticas do solo, criptografia mineral e validação por múltiplos nós.
 - **CONFIRMADO — C4:** os registros são distribuídos entre vilarejos e não dependem de servidor central.
+- **CONFIRMADO — C4:** mantém o histórico de proprietários, transferências e responsáveis atuais por cada território.
+- **CONFIRMADO — C4:** o registro territorial exige aceitação de um Termo de Uso e Responsabilidade, comprometendo o proprietário com a preservação, cooperação e benefício coletivo.
+- **CONFIRMADO — C4:** a posse territorial não autoriza a exploração indiscriminada dos recursos naturais.
+- **CONFIRMADO — C4:** mantém informações compartilhadas sobre solos, recursos naturais, regiões científicas, pesquisas, descobertas e ocupação territorial.
+- **CONFIRMADO — C4:** proprietários registrados que respeitam o termo recebem proteção e assistência científica dos Guardiões do Limiar.
+- **CONFIRMADO — C4:** a assistência dos Guardiões inclui orientação técnica, pesquisas, identificação de recursos e apoio científico.
+- **CONFIRMADO — C4:** promove o compartilhamento de conhecimento, evitando seu monopólio e incentivando o desenvolvimento comunitário.
 - **CONFIRMADO — C4:** receitas de registros territoriais são distribuídas entre os seis grandes vilarejos e submetidas a votação distribuída.
 
 ## Outros conceitos
