@@ -32,7 +32,8 @@ const chapters = [
     "capitulo_02.html",
     "capitulo_03.html",
     "capitulo_04.html",
-    "capitulo_05.html"
+    "capitulo_05.html",
+    "capitulo_06.html"
 
 ];
 
